@@ -7,7 +7,7 @@
 ---
 
 ### 📖 [Getting Started](Home)
-* [Quick Install](Install)
+* [AI Providers](AI-Providers)
 * [Configuration](Config)
 
 ### 🧩 [Core Features](Features)
