@@ -8,7 +8,7 @@
 
 ### 📖 [Getting Started](Home)
 * [AI Providers](AI-Providers)
-* [Configuration](Config)
+* [Embeddings](Embeddings)
 
 ### 🧩 [Core Features](Features)
 * [Memory Types](Memory)
