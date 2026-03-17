@@ -17,7 +17,7 @@
 ### 🏗️ [Build On Top](Build-On-Top)
 * [Custom Tools](Tools)
 * [UI Plugins](Plugins)
-* [Team Setup](Team-Setup) - Team ready out of the box. Extend Aperio to be your `Team Shared Memory` 
+* [Team Setup](Team-Setup) - Extend Aperio to be your `Team Shared Memory` 
 
 ---
 
