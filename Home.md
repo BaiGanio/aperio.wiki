@@ -7,7 +7,7 @@
 ---
 
 ### 📖 [Getting Started](Home)
-* [MPC Tools](MPC-Tools) - Those tools are available to the chat UI, Cursor, Windsurf, or any MCP-compatible agent.
+* [MPC Tools](MPC-Tools) - available to chat UI, Cursor, Windsurf, or any MCP-compatible agent.
 * [AI Providers](AI-Providers)
 
 ### 🧩 [Core Features](Features)
