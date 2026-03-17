@@ -1,4 +1,4 @@
-[[Home|Home]]
+[[📖 README|https://github.com/BaiGanio/aperio?#readme]] | [[🏠 Home|Home]]
 <h1 align="center"> 🏗️ Build On Top</h1>
 <h3 align="center">Aperio is a foundation. The source is fully open — fork it and extend it.</h3>
 
