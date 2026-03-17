@@ -1,4 +1,6 @@
-
+[[📖 README|https://github.com/BaiGanio/aperio?#readme]] | [[🏠 Home|Home]]
+<h1 align="center"> AI Providers</h1>
+<h3 align="center">Aperio is a foundation. The source is fully open — fork it and extend it.</h3>
 
 
 
@@ -17,3 +19,15 @@
 | `claude-haiku-4-5-20251001` | ~$0.01/session | Fast, cheap, daily use |
 | `claude-sonnet-4-6` | ~$0.05/session | Complex coding & research |
 | `claude-opus-4-6` | ~$0.20/session | Maximum capability, deep work |
+
+### Local vs Cloud
+
+| | ⬡ Ollama (Local) | ✦ Claude (Cloud) |
+|---|---|---|
+| **Cost** | Free | ~$0.01–0.20/session |
+| **Privacy** | 100% local | Data sent to Anthropic |
+| **Tool calling** | Good (model dependent) | Excellent |
+| **Reasoning** | qwen3 / deepseek thinking mode | Claude Sonnet / Opus |
+| **Speed** | Depends on hardware | Fast |
+| **Offline** | ✅ Yes | ❌ No |
+| **Best for** | Daily use, privacy, experiments | Heavy research, complex agents |
