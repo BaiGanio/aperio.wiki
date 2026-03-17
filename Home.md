@@ -1,5 +1,6 @@
 
 <h1 align="center">Welcome to the Aperio wiki!</h1>
+<p align="center">Wiki is still under development. Apologize if any issues occures.</p>
 
 **[📖 README](https://github.com/BaiGanio/aperio?tab=readme-ov-file)** | **[📚 Documentation](Docs)** | **[🚀 Roadmap](Roadmap)** | **[🛠️ Troubleshooting](Troubleshooting)** 
 
