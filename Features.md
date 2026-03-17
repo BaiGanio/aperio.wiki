@@ -1,5 +1,5 @@
-
-## Features
+[[📖 README|https://github.com/BaiGanio/aperio?#readme]] | [[🏠 Home|Home]]
+<h1 align="center">Features</h1>
 
 ### 🧠 Persistent Memory
 7 structured types survive every conversation, every tool, every session:
