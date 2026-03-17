@@ -17,7 +17,7 @@
 * [Memory Types](Memory)
 * [Embeddings](Embeddings)
 
-### 🏗️ [Build On Top](Build)
+### 🏗️ [Build On Top](Build-On-Top)
 * [Custom Tools](Tools)
 * [UI Plugins](Plugins)
 * [Team Setup](Team)
