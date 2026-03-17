@@ -1,10 +1,10 @@
 
 <h1 align="center">Welcome to the Aperio wiki!</h1>
 
-**[🏠 Home](Home)** | **[📚 Documentation](Docs)** | **[🚀 Roadmap](Roadmap)** | **[🛠️ Extend](Extend)**
+**[🏠 Home](Home)** | **[📚 Documentation](Docs)** | **[🚀 Roadmap](Roadmap)** | **[🛠️ Extend](Extend)** 
 
 ---
-<sub>Built with 🧠 by [Your Team Name] • [Contribute on GitHub](https://github.com...)</sub>
+<sub>Built with 🧠 by [(BG) Team] • [Contribute on GitHub](https://github.com...)</sub>
 
 
 ---
