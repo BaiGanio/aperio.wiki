@@ -10,7 +10,7 @@ An embedding converts your text into a list of numbers that represent its meanin
 
 Two semantically similar sentences produce vectors that are mathematically close — that's how `recall` finds the right memory even when you phrase the question differently.
 
-## 1️⃣ **Ollama** *(default)* | `mxbai-embed-large` — zero external calls, 1024 dims
+### 1️⃣ **Ollama** *(default)* | `mxbai-embed-large` — zero external calls, 1024 dims
 #### Aperio is fully air-gapped — zero data leaves your machine
 
 Complete privacy with no external API calls at all - thanks to the local embedding model:
@@ -19,7 +19,7 @@ Complete privacy with no external API calls at all - thanks to the local embeddi
 
 
 
-## 2️⃣ **Voyage AI** *(optional)* | `voyage-3` — 1024 dims, highest quality, 50M free tokens/month
+### 2️⃣ **Voyage AI** *(optional)* | `voyage-3` — 1024 dims, highest quality, 50M free tokens/month
 #### What leaves your machine if choose Voyage AI
 
 If Aperio uses **Voyage AI** to generate embeddings, here's exactly what happens:
