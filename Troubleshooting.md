@@ -1,4 +1,4 @@
-[[📖 README|https://github.com/BaiGanio/aperio?tab=readme-ov-file]] | [[🏠 Home|Home]]
+[[📖 README|https://github.com/BaiGanio/aperio?#readme]] | [[🏠 Home|Home]]
 ## Troubleshooting
 
 **Semantic search not working / full-text fallback**
