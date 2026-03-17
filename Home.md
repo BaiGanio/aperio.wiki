@@ -7,6 +7,7 @@
 ---
 
 ### 📖 [Getting Started](Home)
+* [MPC Tools](MPC-Tools)
 * [AI Providers](AI-Providers)
 * [Embeddings](Embeddings)
 
