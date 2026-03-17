@@ -9,7 +9,6 @@
 ### 📖 [Getting Started](Home)
 * [MPC Tools](MPC-Tools)
 * [AI Providers](AI-Providers)
-* [Embeddings](Embeddings)
 
 ### 🧩 [Core Features](Features)
 * [Memory Types](Memory)
