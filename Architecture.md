@@ -1,3 +1,4 @@
+[[📖 README|https://github.com/BaiGanio/aperio?#readme]] | [[🏠 Home|Home]]
 # ✨ Aperio — Architecture & Design Decisions
 
 > *"Any fool can build a complex system. It takes a genius to build a simple one."*
