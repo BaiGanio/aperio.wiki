@@ -107,6 +107,12 @@ Run dedup with dry_run false and merge the duplicates
 
 </details>
 
+<p align="right">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
+---
+
 <h3 align="center">📁 File Management Tools</h3>
 <details>
   <summary><strong>read_file</strong>  — Read a file from disk</summary>
@@ -168,6 +174,12 @@ Write the updated README content to ~/Projects/aperio/README.md
 
 </details>
 
+<p align="right">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
+---
+
 <h3 align="center">🌐 Web Management Tools</h3>
 <details>
   <summary><strong>fetch_url</strong>  — Fetch a webpage</summary>
@@ -187,6 +199,10 @@ Fetch https://fly.io/docs/pricing and compare their plans
 
 </details>
 
+<p align="right">
+  [<a href="#top">Back to top ↑</a>]
+</p>
+
 ---
 
 ### 📄 Take a notes
@@ -198,8 +214,6 @@ Fetch https://fly.io/docs/pricing and compare their plans
 - **Embeddings matter** — if recall feels off, run `backfill_embeddings` to fix semantic search -AZ
 
 💡 Check out our wiki page [MPC Tools](https://github.com/BaiGanio/aperio/wiki/MPC-Tools) for more details.
-
----
 
 <p align="right">
   [<a href="#top">Back to top ↑</a>]
