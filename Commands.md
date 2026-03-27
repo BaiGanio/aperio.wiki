@@ -20,3 +20,5 @@ npm run start:cloud # Anthropic (Claude) | 3000
 ```
 npm run chat:cloud # Anthropic — terminal only
 ```
+
+> 💡 Both instances (local and cloud) can run simultaneously (one via web uo, other via terminal) and share the same memory database.
