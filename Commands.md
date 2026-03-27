@@ -1,4 +1,7 @@
-### 🖥️ Commands
+[[📖 README|https://github.com/BaiGanio/aperio?#readme]] | [[🏠 Home|Home]]
+<h1 align="center">🖥️ Commands</h1>
+<h3 align="center">Choose command based on your desired workflow</h3>
+
 ```
 npm start # whatever .env says | 3000
 ```
