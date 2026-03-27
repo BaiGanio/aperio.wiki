@@ -10,6 +10,7 @@
 * [Architecture & Design Decisions](Architecture)
 * [MPC Tools](MPC-Tools) - available to chat UI, Cursor, Windsurf, or any MCP-compatible agent.
 * [AI Providers](AI-Providers)
+* [Commands](Commands)
 
 ### 🧩 [Core Features](Features)
 * [Memory Types](Memory)
