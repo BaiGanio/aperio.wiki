@@ -1,5 +1,5 @@
 [[📖 README|https://github.com/BaiGanio/aperio?#readme]] | [[🏠 Home|Home]]
-## Troubleshooting
+## Use this to troubleshoot ✨ Aperio
 
 ### What a healthy startup looks like
 ```
