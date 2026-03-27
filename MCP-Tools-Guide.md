@@ -5,8 +5,8 @@
 
 <p align="center">NOTE: Chevrons are expandable. Click each for quick examples.</p>
 
-### 🧠 Memory Management Tools
-
+---
+<h3 align="center">🧠 Memory Management Tools</h3>
 <details>
   <summary><strong>remember</strong> — Save a memory</summary><br>
 
@@ -107,8 +107,7 @@ Run dedup with dry_run false and merge the duplicates
 
 </details>
 
-### 📁 File Tools
-
+<h3 align="center">📁 File Management Tools</h3>
 <details>
   <summary><strong>read_file</strong>  — Read a file from disk</summary>
   <br>
@@ -169,8 +168,7 @@ Write the updated README content to ~/Projects/aperio/README.md
 
 </details>
 
-### 🌐 Web Tools
-
+<h3 align="center">🌐 Web Management Tools</h3>
 <details>
   <summary><strong>fetch_url</strong>  — Fetch a webpage</summary>
   <br>
@@ -189,7 +187,9 @@ Fetch https://fly.io/docs/pricing and compare their plans
 
 </details>
 
-#### 📄 Take a notes
+---
+
+### 📄 Take a notes
 
 - **Be explicit when saving** — say "remember that..." or "save this as a memory" to trigger `remember` immediately
 - **Semantic search is powerful** — ask about topics, not exact titles. "my database decisions" finds more than "postgres"
@@ -198,6 +198,8 @@ Fetch https://fly.io/docs/pricing and compare their plans
 - **Embeddings matter** — if recall feels off, run `backfill_embeddings` to fix semantic search -AZ
 
 💡 Check out our wiki page [MPC Tools](https://github.com/BaiGanio/aperio/wiki/MPC-Tools) for more details.
+
+---
 
 <p align="right">
   [<a href="#top">Back to top ↑</a>]
