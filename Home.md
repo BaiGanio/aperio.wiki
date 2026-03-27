@@ -9,6 +9,7 @@
 ### 📖 [Getting Started](Home)
 * [Architecture & Design Decisions](Architecture)
 * [MPC Tools](MPC-Tools) - available to chat UI, Cursor, Windsurf, or any MCP-compatible agent.
+* [MCP Tools Guide](MCP-Tools-Guide) - extended examples on `How to use Aperio?`.
 * [AI Providers](AI-Providers)
 * [Commands](Commands)
 
