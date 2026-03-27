@@ -22,4 +22,3 @@ npm run chat:cloud # Anthropic — terminal only
 ```
 
 > 💡 Both instances (local and cloud) can run simultaneously and share the same memory database.   
-> One via the Web UI, other via the terminal 
