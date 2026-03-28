@@ -146,22 +146,29 @@
 
 </details> 
 
+<details>
+  <summary><h3>Q: Every Other Run After the First?</h3></summary><br>
 
-## Every Run After the First
+> Just double-click `START.sh` or run `./START.sh` in the terminal.    
+> The script will:    
+>  1. Check the port (as always, just in case)    
+>  2. See that `OLLAMA_MODEL` is already set in the file    
+>  3. Confirm the model is installed locally    
+>  4. Skip everything else    
+>  5. Start the server and open the browser   
 
-Just double-click `START.sh` or run `./START.sh` in the terminal.
+> That's it. The script takes over from here. Read below to understand exactly what it does and why.   
 
-The script will:
+> **Total time from running the script to the app being open: typically 3–5 seconds.**
 
-1. Check the port (as always, just in case)
-2. See that `OLLAMA_MODEL` is already set in the file
-3. Confirm the model is installed locally
-4. Skip everything else
-5. Start the server and open the browser
+> Nothing is re-downloaded. Nothing is re-installed. No questions are asked.
+</details>
 
-**Total time from running the script to the app being open: typically 3–5 seconds.**
 
-Nothing is re-downloaded. Nothing is re-installed. No questions are asked.
+
+
+
+
 
 ---
 
