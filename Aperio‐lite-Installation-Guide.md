@@ -58,8 +58,8 @@
 > The app's server is written in JavaScript, so it needs Node.js (version 18 or newer) to run.   
 > If Node.js is missing, you'll be asked if you want to install it. Choosing **Y** installs it automatically using your system's package manager — Homebrew on macOS, NodeSource on Linux.  
 
-> **Why?** - Node.js is the runtime engine — without it, the server simply cannot start.   
-> <a href="#first-run">Back to top</a>  
+> **Why?** - Node.js is the runtime engine — without it, the server simply cannot start. 
+<p align="right">[<a href="#top">Back to top ↑</a>]</p>
 
 > ### Step 3 — Ollama Check   
 > Ollama is the tool that runs AI language models locally on your machine. It's what allows Aperio-lite to work completely offline after setup.   
