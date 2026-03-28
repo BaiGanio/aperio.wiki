@@ -21,7 +21,7 @@
 ---
 
 <details>
-  <summary><h3>Q: How to Run It?</h3></summary><br>
+  <summary><h3>Q: How to Run It?</h3></summary>
 
 > 1. Open a Terminal window.
 > 2. Navigate to the folder where `START.sh` lives:
@@ -42,7 +42,7 @@
 
 <a name="first-run"></a>
 <details>
-  <summary><h3>Q: What Happens on First Run?</h3></summary><br>
+  <summary><h3>Q: What Happens on First Run?</h3></summary>
 
 > ### Step 1 — Port Check   
 > The app runs on port `31337`. The script checks whether anything else is already using that port.   
@@ -211,7 +211,7 @@ Close your terminal and open a fresh one. The PATH update from the Node.js insta
 ---
 
 <details>
-  <summary><h3>Q: What Gets Installed on Your System?</h3></summary><br>
+  <summary><h3>Q: What Gets Installed on Your System?</h3></summary>
 
 > | Tool | Location | Can be removed? |
 > |---|---|---|
@@ -225,43 +225,41 @@ Close your terminal and open a fresh one. The PATH update from the Node.js insta
 </details>
 
 <details>
-  <summary><h3>Q: Want to Switch to a Different Model Later?</h3></summary><br>
+  <summary><h3>Q: Want to Switch to a Different Model Later?</h3></summary>
 
-> | Tool | Location | Can be removed? |
-> |---|---|---|
-> | Node.js | System-wide (`/usr/local`) | Yes, via `brew` or `apt` |
-> | Ollama | System-wide (`/usr/local/bin`) | Yes, via uninstall script |
-> | AI model | `~/.ollama/models/` | Yes, delete the folder |
-> | Embed model | `~/.ollama/models/` | Yes, same folder |
-> | `node_modules` | Inside the app folder | Yes, delete the folder |  
+> Open `START.sh` in any text editor and find this line near the top:   
+> ```bash
+> OLLAMA_MODEL="qwen3:14b"   # ← or whatever is currently set
+> ```  
 
-> Nothing is sent to any external server after the initial download. All AI processing happens on your own hardware.
+> Change it back to empty:
+> ```bash
+> OLLAMA_MODEL=""
+> ```
+
+> Or, to check what models you already have installed, run in your terminal:
+> ```bash
+> ollama serve
+> ollama list
+> ```
+
+> Then set your preferred model from that list directly:    
+> ```bash
+> OLLAMA_MODEL="qwen3:8b"   # or whatever you have downloaded
+> ```
+
+> Save the file and run `./START.sh` again. The full setup flow will run once more, letting you pick a new model. After that, the script patches itself again with the new choice.
 </details>
 ## 
 
-Open `START.sh` in any text editor and find this line near the top:
 
-```bash
-OLLAMA_MODEL="qwen3:14b"   # ← or whatever is currently set
-```
 
-Change it back to empty:
 
-```bash
-OLLAMA_MODEL=""
-```
 
-Or, to check what models you already have installed, run in your terminal:
 
-```bash
-ollama serve
-ollama list
-```
 
-Then set your preferred model from that list directly:
 
-```bash
-OLLAMA_MODEL="qwen3:8b"   # or whatever you have downloaded
-```
 
-Save the file and run `./START.sh` again. The full setup flow will run once more, letting you pick a new model. After that, the script patches itself again with the new choice.
+
+
+
