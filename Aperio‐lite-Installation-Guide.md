@@ -207,7 +207,7 @@ Close your terminal and open a fresh one. The PATH update from the Node.js insta
 ---
 
 <details>
-  <summary><h3>Q: What Gets Installed on The System? How Do I know It is Save?</h3></summary>
+  <summary><h3>Q: What Gets Installed on The System? How Do I know It is SAFE?</h3></summary>
 
 > | Tool | Location | Can be removed? |
 > |---|---|---|
