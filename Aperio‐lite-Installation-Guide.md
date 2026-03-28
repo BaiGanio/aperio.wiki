@@ -210,7 +210,7 @@ Close your terminal and open a fresh one. The PATH update from the Node.js insta
 ---
 
 <details>
-  <summary><h3>Q: What Gets Installed on My System?</h3></summary><br>
+  <summary><h3>Q: What Gets Installed on Your System?</h3></summary><br>
 
 > | Tool | Location | Can be removed? |
 > |---|---|---|
@@ -223,8 +223,20 @@ Close your terminal and open a fresh one. The PATH update from the Node.js insta
 > Nothing is sent to any external server after the initial download. All AI processing happens on your own hardware.
 </details>
 
+<details>
+  <summary><h3>Q: Want to Switch to a Different Model Later?</h3></summary><br>
 
-## Want to Switch to a Different Model Later?
+> | Tool | Location | Can be removed? |
+> |---|---|---|
+> | Node.js | System-wide (`/usr/local`) | Yes, via `brew` or `apt` |
+> | Ollama | System-wide (`/usr/local/bin`) | Yes, via uninstall script |
+> | AI model | `~/.ollama/models/` | Yes, delete the folder |
+> | Embed model | `~/.ollama/models/` | Yes, same folder |
+> | `node_modules` | Inside the app folder | Yes, delete the folder |  
+
+> Nothing is sent to any external server after the initial download. All AI processing happens on your own hardware.
+</details>
+## 
 
 Open `START.sh` in any text editor and find this line near the top:
 
