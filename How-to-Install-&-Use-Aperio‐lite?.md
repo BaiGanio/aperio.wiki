@@ -171,40 +171,41 @@
 > Or simply close the terminal window directly. The app will stop automatically when the terminal closes.
 </details>
 
-## Troubleshooting
+<details>
+  <summary><h3>Q: How to Troubleshoot the Errors  I seen in the Terminal?</h3></summary><br>
+      
+> ERROR: **"Port 31337 is already in use"**    
+> The app is probably already running. Open your browser and go to `http://localhost:31337`.    
+> If you want a fresh restart, choose **Y** when > the script asks to kill the existing process.  
 
-**"Port 31337 is already in use"**
-The app is probably already running. Open your browser and go to `http://localhost:31337`. If you want a fresh restart, choose **Y** when the script asks to kill the existing process.
+> ERROR: **"Ollama failed to start after 20 seconds"**    
+> Try starting Ollama manually first:    
+> ```bash    
+> ollama serve   
+> ```    
+> Wait for it to print `Listening on 127.0.0.1:11434`, then run `START.sh` again in a new terminal tab.  
 
----
+> ERROR: **"Error: pull model manifest: file does not exist"**    
+> The model name stored in `START.sh` may be outdated. Open `START.sh` in a text editor, find the line `OLLAMA_MODEL="..."` and clear it back to:    
+> ```bash    
+> OLLAMA_MODEL=""    
+> ```   
+> This forces the setup flow to run again and re-select a valid model.
 
-**"Ollama failed to start after 20 seconds"**
-Try starting Ollama manually first:
-```bash
-ollama serve
-```
-Wait for it to print `Listening on 127.0.0.1:11434`, then run `START.sh` again in a new terminal tab.
+> ERROR: **"Error: pull model manifest: file does not exist"**     
+> The model name stored in `START.sh` may be outdated. Open `START.sh` in a text editor, find the line `OLLAMA_MODEL="..."` and clear it back to:     
+> ```bash     
+> OLLAMA_MODEL=""    
+> ```    
+> This forces the setup flow to run again and re-select a valid model.
 
----
+> ERROR: **"It runs but the AI responses are extremely slow"**     
+> You may have manually selected a model too large for your RAM. Reset `OLLAMA_MODEL=""` in `START.sh` as described above and let the auto-selection pick a better fit.
 
-**"Error: pull model manifest: file does not exist"**
-The model name stored in `START.sh` may be outdated. Open `START.sh` in a text editor, find the line `OLLAMA_MODEL="..."` and clear it back to:
-```bash
-OLLAMA_MODEL=""
-```
-This forces the setup flow to run again and re-select a valid model.
+> ERROR: **"npm: command not found" after Node.js was installed**     
+> Close your terminal and open a fresh one. The PATH update from the Node.js installer only takes effect in new terminal sessions.
 
----
-
-**"It runs but the AI responses are extremely slow"**
-You may have manually selected a model too large for your RAM. Reset `OLLAMA_MODEL=""` in `START.sh` as described above and let the auto-selection pick a better fit.
-
----
-
-**"npm: command not found" after Node.js was installed**
-Close your terminal and open a fresh one. The PATH update from the Node.js installer only takes effect in new terminal sessions.
-
----
+</details>
 
 <details>
   <summary><h3>Q: What Gets Installed on The System? How Do I know It is SAFE?</h3></summary>
@@ -223,7 +224,7 @@ Close your terminal and open a fresh one. The PATH update from the Node.js insta
 ### Q: How to Switch to a Different Model? I have models on my system??
 
 <details>
-  <summary><h3>A: Model Tiers</h3></summary>
+  <summary><h3>A: Use Model Tiers</h3></summary>
 
 > Open `START.sh` in any text editor and find this line near the top:   
 > ```bash
