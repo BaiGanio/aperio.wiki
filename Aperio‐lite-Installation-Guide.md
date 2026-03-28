@@ -3,7 +3,7 @@
 
 > Everything runs locally on your machine.
 > No cloud. No subscriptions. No data leaving your computer.
-
+> ❗ Windows instructions are currently in progress. This page will be updated once we are ready.
 ---
 
 ## Before You Start — What You Need
