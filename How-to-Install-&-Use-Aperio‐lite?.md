@@ -220,8 +220,10 @@ Close your terminal and open a fresh one. The PATH update from the Node.js insta
 > Nothing is sent to any external server after the initial download. All AI processing happens on your own hardware.
 </details>
 
+### Q: How to Switch to a Different Model? I have models on my system??
+
 <details>
-  <summary><h3>Q: Want to Switch to a Different Model Later? What if I have already downloaded models in my system?</h3></summary>
+  <summary><h3>A: Model Tiers</h3></summary>
 
 > Open `START.sh` in any text editor and find this line near the top:   
 > ```bash
