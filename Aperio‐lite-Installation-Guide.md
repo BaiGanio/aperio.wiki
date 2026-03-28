@@ -3,7 +3,7 @@
 
 > Everything runs locally on your machine.   
 > No cloud. No subscriptions. No data leaving your computer.   
-> NOTE: No technical knowledge required. The script handles everything.
+> NOTE: No technical knowledge required. The script handles everything.    
 > ❗ Windows instructions are currently in progress. This page will be updated once we are ready.
 ---
 
