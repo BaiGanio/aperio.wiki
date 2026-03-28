@@ -12,6 +12,7 @@
 * [MCP Tools Guide](MCP-Tools-Guide) - extended examples on `How to use Aperio?`.
 * [AI Providers](AI-Providers)
 * [Commands](Commands)
+* [Aperio-lite Installation Guide](https://github.com/BaiGanio/aperio/wiki/Aperio%E2%80%90lite-Installation-Guide)
 
 ### 🧩 [Core Features](Features)
 * [Memory Types](Memory)
