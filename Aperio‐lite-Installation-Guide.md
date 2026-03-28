@@ -164,24 +164,15 @@
 > Nothing is re-downloaded. Nothing is re-installed. No questions are asked.
 </details>
 
+<details>
+  <summary><h3>Q: How to Stop the App?</h3></summary><br>
 
+> In the terminal window where `START.sh` is running:         
+> - **Press Enter once** → begins shutdown    
+> - **Press any key** → closes the terminal window    
 
-
-
-
-
----
-
-## How to Stop the App
-
-In the terminal window where `START.sh` is running:
-
-- **Press Enter once** → begins shutdown
-- **Press any key** → closes the terminal window
-
-Or simply close the terminal window directly. The app will stop automatically when the terminal closes.
-
----
+> Or simply close the terminal window directly. The app will stop automatically when the terminal closes.
+</details>
 
 ## Troubleshooting
 
@@ -218,19 +209,20 @@ Close your terminal and open a fresh one. The PATH update from the Node.js insta
 
 ---
 
-## What Gets Installed on Your System
+<details>
+  <summary><h3>Q: What Gets Installed on My System?</h3></summary><br>
 
-| Tool | Location | Can be removed? |
-|---|---|---|
-| Node.js | System-wide (`/usr/local`) | Yes, via `brew` or `apt` |
-| Ollama | System-wide (`/usr/local/bin`) | Yes, via uninstall script |
-| AI model | `~/.ollama/models/` | Yes, delete the folder |
-| Embed model | `~/.ollama/models/` | Yes, same folder |
-| `node_modules` | Inside the app folder | Yes, delete the folder |
+> | Tool | Location | Can be removed? |
+> |---|---|---|
+> | Node.js | System-wide (`/usr/local`) | Yes, via `brew` or `apt` |
+> | Ollama | System-wide (`/usr/local/bin`) | Yes, via uninstall script |
+> | AI model | `~/.ollama/models/` | Yes, delete the folder |
+> | Embed model | `~/.ollama/models/` | Yes, same folder |
+> | `node_modules` | Inside the app folder | Yes, delete the folder |  
 
-Nothing is sent to any external server after the initial download. All AI processing happens on your own hardware.
+> Nothing is sent to any external server after the initial download. All AI processing happens on your own hardware.
+</details>
 
----
 
 ## Want to Switch to a Different Model Later?
 
