@@ -59,7 +59,7 @@
 > If Node.js is missing, you'll be asked if you want to install it. Choosing **Y** installs it automatically using your system's package manager — Homebrew on macOS, NodeSource on Linux.  
 
 > **Why?** - Node.js is the runtime engine — without it, the server simply cannot start. 
-<p align="right">[<a href="#first-run">Back to top ↑</a>]</p>
+> <p align="right">[<a href="#first-run">Back to top ↑</a>]</p>
 
 > ### Step 3 — Ollama Check   
 > Ollama is the tool that runs AI language models locally on your machine. It's what allows Aperio-lite to work completely offline after setup.   
