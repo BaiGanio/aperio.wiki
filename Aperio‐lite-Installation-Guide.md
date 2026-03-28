@@ -42,7 +42,7 @@
 
 <a name="first-run"></a>
 <details>
-  <summary><h2>Q: What Happens on First Run?</h2></summary><br>
+  <summary><h3>Q: What Happens on First Run?</h3></summary><br>
 
 > ### Step 1 — Port Check   
 > The app runs on port `31337`. The script checks whether anything else is already using that port.   
@@ -96,70 +96,56 @@
 > **Why?** - Running a model that's too large for your RAM forces the system to use slow disk swap, making the AI essentially unusable. The auto-selection ensures a good experience out of the box.   
 > <p align="right">[<a href="#first-run">Back to top ↑</a>]</p>
 
-</details>
+> ### Step 6 — Downloading the AI Model    
+> The selected language model is downloaded via `ollama pull <model-name>`. This is a **one-time download**. Progress is shown in the terminal. Depending on your internet speed and the model size, this can take anywhere from a few minutes to half an hour.   
 
+> **Why?** - The model file is the AI's "brain". It must be stored locally so the app can run it without any internet connection after setup.   
+> <p align="right">[<a href="#first-run">Back to top ↑</a>]</p>
 
+> ### Step 7 — Downloading the Embedding Model  
+> A second, smaller model called `mxbai-embed-large` is also downloaded. This is the "vector engine" — it converts text into mathematical representations used for search and memory features.      
 
-### Step 6 — Downloading the AI Model
+> **Why?** - Language models answer questions, but they can't search efficiently on their own. The embedding model enables semantic search: finding relevant information by meaning, not just keyword matching. This powers LanceDB, the local vector database used internally by Aperio-lite.       
+> <p align="right">[<a href="#first-run">Back to top ↑</a>]</p>
 
-The selected language model is downloaded via `ollama pull <model-name>`. This is a **one-time download**. Progress is shown in the terminal. Depending on your internet speed and the model size, this can take anywhere from a few minutes to half an hour.
+> ### Step 8 — Installing App Dependencies        
+> The script runs:    
+>   ```bash
+>   npm install @lancedb/lancedb uuid ollama     
+>   ```    
+> | Package | Purpose |
+> |---|---|
+> | `@lancedb/lancedb` | Vector database for local semantic search |
+> | `uuid` | Generates unique IDs for internal records |
+> | `ollama` | JavaScript client to talk to the Ollama server |
 
-> **Why:** The model file is the AI's "brain". It must be stored locally so the app can run it without any internet connection after setup.
+> **Why?** - These packages are what connect the app's interface to the AI model and the search engine running on your machine.           
+> <p align="right">[<a href="#first-run">Back to top ↑</a>]</p>
 
----
+> ### Step 9 — Self-Patch *(the smart bit)*          
+> After everything is installed successfully, the script writes your chosen model name directly back into itself:        
+>   ```bash
+>   # Before first run:
+>   OLLAMA_MODEL=""
+>
+>   # After first run (example):
+>   OLLAMA_MODEL="qwen3:14b"   # ← or whatever was chosena     
+>   ```    
 
-### Step 7 — Downloading the Embedding Model
+> **Why?** - The next time you run `START.sh`, it reads this value, confirms the model is already installed locally, and skips the entire setup flow — going straight to launching the server. No questions, no downloads, no waiting. Just instant startup every time after the first run.               
+> <p align="right">[<a href="#first-run">Back to top ↑</a>]</p>
 
-A second, smaller model called `mxbai-embed-large` is also downloaded. This is the "vector engine" — it converts text into mathematical representations used for search and memory features.
+> ### Step 10 — Launch           
+> The app server starts in the background and your browser opens automatically to:            
+>   ```bash
+>   http://localhost:31337
+>   ```    
+> The terminal window keeps the server alive. **Do not close it** while you're using the app.    
+          
+> <p align="right">[<a href="#first-run">Back to top ↑</a>]</p>
 
-> **Why:** Language models answer questions, but they can't search efficiently on their own. The embedding model enables semantic search: finding relevant information by meaning, not just keyword matching. This powers LanceDB, the local vector database used internally by Aperio-lite.
+</details> 
 
----
-
-### Step 8 — Installing App Dependencies
-
-The script runs:
-```bash
-npm install @lancedb/lancedb uuid ollama
-```
-
-| Package | Purpose |
-|---|---|
-| `@lancedb/lancedb` | Vector database for local semantic search |
-| `uuid` | Generates unique IDs for internal records |
-| `ollama` | JavaScript client to talk to the Ollama server |
-
-> **Why:** These packages are what connect the app's interface to the AI model and the search engine running on your machine.
-
----
-
-### Step 9 — Self-Patch *(the smart bit)*
-
-After everything is installed successfully, the script writes your chosen model name directly back into itself:
-
-```bash
-# Before first run:
-OLLAMA_MODEL=""
-
-# After first run (example):
-OLLAMA_MODEL="qwen3:14b"   # ← or whatever was chosen
-```
-
-> **Why:** The next time you run `START.sh`, it reads this value, confirms the model is already installed locally, and skips the entire setup flow — going straight to launching the server. No questions, no downloads, no waiting. Just instant startup every time after the first run.
-
----
-
-### Step 10 — Launch
-
-The app server starts in the background and your browser opens automatically to:
-
-```
-http://localhost:31337
-```
-
-The terminal window keeps the server alive. **Do not close it** while you're using the app.
-
----
 
 ## Every Run After the First
 
