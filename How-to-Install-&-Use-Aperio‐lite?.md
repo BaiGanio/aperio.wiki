@@ -17,9 +17,9 @@
 ---
 
 ### Q: How to Run It? What Are the Requirements?
-
+### A: You Do Not Need Additional Software or/and Hardware Acceleration.
 <details>
-  <summary><h3> You Do Not Need Additional Software or/and Hardware.</h3></summary>
+  <summary><h3>Example:</h3></summary>
 
 > 1. Open a Terminal window.
 > 2. Navigate to the folder where `START.sh` lives:
