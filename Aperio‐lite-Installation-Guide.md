@@ -20,7 +20,6 @@
 ---
  
 <details>
-  <a name="how-to-run"></a>
   <summary><h2>Q: How to Run It?</h2></summary><br>
 
 > 1. Open a Terminal window.
@@ -41,6 +40,8 @@
 </details>
 
 <details>
+
+  <a name="first-run"></a>
   <summary><h2>Q: What Happens on First Run?</h2></summary><br>
 
 > ### Step 1 — Port Check   
@@ -58,22 +59,22 @@
 > The app's server is written in JavaScript, so it needs Node.js (version 18 or newer) to run.   
 > If Node.js is missing, you'll be asked if you want to install it. Choosing **Y** installs it automatically using your system's package manager — Homebrew on macOS, NodeSource on Linux.  
 
-> **Why?** - Node.js is the runtime engine — without it, the server simply cannot start.
-> <a href="#top">Back to top</a>  
+> **Why?** - Node.js is the runtime engine — without it, the server simply cannot start.   
+> <a href="#first-run">Back to top</a>  
 
 > ### Step 3 — Ollama Check   
 > Ollama is the tool that runs AI language models locally on your machine. It's what allows Aperio-lite to work completely offline after setup.   
 > If Ollama is missing, you'll be asked if you want to install it. Choosing **Y** runs the official Ollama installer automatically.    
 
-> **Why?** - Ollama is the engine that powers all AI features. It manages downloading, running, and communicating with the language model.
-> <a href="#top">Back to top</a>  
+> **Why?** - Ollama is the engine that powers all AI features. It manages downloading, running, and communicating with the language model.   
+> <a href="#first-run">Back to top</a>  
 
 > ### Step 4 — Starting the Ollama Server
 > Once Ollama is installed, its background service needs to be running before any model can be used. The script checks if it's already active by pinging it on port `11434`.       
 > If it's not running, the script starts it automatically and waits up to 20 seconds for it to become ready.      
 
-> **Why?** - Ollama operates as a local API server. The app sends requests to it just like a web request, so it must be listening before anything else can happen.
-> <a href="#top">Back to top</a>  
+> **Why?** - Ollama operates as a local API server. The app sends requests to it just like a web request, so it must be listening before anything else can happen.   
+> <a href="#first-run">Back to top</a>  
 
 > ### Step 5 — Hardware Analysis & Model Selection   
 > The script reads your total RAM and free disk space, then suggests the best AI model your machine can run comfortably.       
@@ -92,8 +93,8 @@
 >  - **N** — opens a manual selection menu where you can pick any tier yourself
 > If you pick a model larger than your RAM supports, the script will warn you that it will run very slowly and ask for confirmation before continuing.   
 
-> **Why?** - Running a model that's too large for your RAM forces the system to use slow disk swap, making the AI essentially unusable. The auto-selection ensures a good experience out of the box.
-> <a href="#top">Back to top</a>  
+> **Why?** - Running a model that's too large for your RAM forces the system to use slow disk swap, making the AI essentially unusable. The auto-selection ensures a good experience out of the box.   
+> <a href="#first-run">Back to top</a>  
 </details>
 
 
