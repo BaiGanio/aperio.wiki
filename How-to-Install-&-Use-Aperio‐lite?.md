@@ -16,8 +16,10 @@
 > ❗NOTE: Windows instructions are currently in progress. This page will be updated once we are ready.
 ---
 
+### Q: How to Run It? What Are the Requirements?
+
 <details>
-  <summary><h3>Q: How to Run It? Do I need additional software or/and hardware requirements?</h3></summary>
+  <summary><h3> You Do Not Need Additional Software or/and Hardware.</h3></summary>
 
 > 1. Open a Terminal window.
 > 2. Navigate to the folder where `START.sh` lives:
@@ -36,9 +38,11 @@
 > That's it. The script takes over from here. Read below to understand exactly what it does and why.
 </details>
 
+### Q: What Is This Script Doing on First Run?
+
 <a name="first-run"></a>
 <details>
-  <summary><h3>Q: What Happens on First Run? What is this START script doing?</h3></summary>
+  <summary><h3>A: On First Run There is System Check and Best Fit AI Model Proposal</h3></summary>
 
 > ### Step 1 — Port Check   
 > The app runs on port `31337`. The script checks whether anything else is already using that port.   
@@ -142,9 +146,11 @@
 
 </details> 
 
+### Q: I should Make This Every Single Run? 
+
 <a name="every-other-run"></a>
 <details>
-  <summary><h3>Q: Every Other Run After the First? How to make it double-clicked on my Desktop?</h3></summary><br>
+  <summary><h3>A: You Can Make it Double-Clicked on The Desktop.</h3></summary><br>
 
 > Just double-click `START.sh` or run `./START.sh` in the terminal.    
 > The script will:    
@@ -161,8 +167,10 @@
 > Nothing is re-downloaded. Nothing is re-installed. No questions are asked.
 </details>
 
+### Q: How to Stop and Uninstall Aperio?
+
 <details>
-  <summary><h3>Q: How to Stop the App? What If I want to Remove/Uninstall It?</h3></summary><br>
+  <summary><h3>A: Aperio is easy for Remove/Uninstall.</h3></summary><br>
 
 > In the terminal window where `START.sh` is running:         
 > - **Press Enter once** → begins shutdown    
@@ -171,8 +179,10 @@
 > Or simply close the terminal window directly. The app will stop automatically when the terminal closes.
 </details>
 
+### Q: How to Troubleshoot Errors?
+
 <details>
-  <summary><h3>Q: How to Troubleshoot the Errors  I seen in the Terminal?</h3></summary><br>
+  <summary><h3>A: Errors are Visual in The Terminal it's Your default.</h3></summary><br>
       
 > ERROR: **"Port 31337 is already in use"**    
 > The app is probably already running. Open your browser and go to `http://localhost:31337`.    
@@ -207,8 +217,10 @@
 
 </details>
 
+### Q: What Gets Installed on The System? How Do I know It is SAFE?
+
 <details>
-  <summary><h3>Q: What Gets Installed on The System? How Do I know It is SAFE?</h3></summary>
+  <summary><h3>A: Nothing is sent to any external server after the initial download.</h3></summary>
 
 > | Tool | Location | Can be removed? |
 > |---|---|---|
@@ -218,7 +230,7 @@
 > | Embed model | `~/.ollama/models/` | Yes, same folder |
 > | `node_modules` | Inside the app folder | Yes, delete the folder |  
 
-> Nothing is sent to any external server after the initial download. All AI processing happens on your own hardware.
+> All AI processing happens on your own hardware.
 </details>
 
 ### Q: How to Switch to a Different Model? I have models on my system??
