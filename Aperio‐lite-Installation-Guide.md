@@ -1,12 +1,5 @@
 [📖 README](https://github.com/BaiGanio/aperio?#readme) | [🏠 WIKI](https://github.com/BaiGanio/aperio/wiki)
 # How to Install & Use Aperio-lite
-
-> Everything runs locally on your machine.   
-> No cloud. No subscriptions. No data leaving your computer.   
-> NOTE: No technical knowledge required. The script handles everything.    
-> ❗ Windows instructions are currently in progress. This page will be updated once we are ready.
----
-
 ## Before You Start — What You Need
 
 | Requirement | Details |
@@ -18,6 +11,9 @@
 | **How to choose?** | The script selects `Best Fit` for your machine *(see the Model Tiers section below)* |
 | **RAM** | 4 GB minimum. More RAM = smarter AI model selected automatically. |
 
+> ❗Everything runs locally on your machine. No cloud. No subscriptions. No data leaving your computer.   
+> 💡NOTE: No technical knowledge required. The script handles everything.    
+> 💡NOTE: Windows instructions are currently in progress. This page will be updated once we are ready.
 ---
 
 <details>
