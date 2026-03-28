@@ -1,4 +1,4 @@
-# Aperio-lite — How to Install & Use
+# How to Install & Use
 
 > Everything runs locally on your machine.
 > No cloud. No subscriptions. No data leaving your computer.
