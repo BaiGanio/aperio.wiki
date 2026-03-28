@@ -17,7 +17,7 @@
 ---
 
 <details>
-  <summary><h3>Q: How to Run It?</h3></summary>
+  <summary><h3>Q: How to Run It? Do I need additional software or/and hardware requirements?</h3></summary>
 
 > 1. Open a Terminal window.
 > 2. Navigate to the folder where `START.sh` lives:
@@ -38,7 +38,7 @@
 
 <a name="first-run"></a>
 <details>
-  <summary><h3>Q: What Happens on First Run?</h3></summary>
+  <summary><h3>Q: What Happens on First Run? What is this START script doing?</h3></summary>
 
 > ### Step 1 — Port Check   
 > The app runs on port `31337`. The script checks whether anything else is already using that port.   
@@ -144,7 +144,7 @@
 
 <a name="every-other-run"></a>
 <details>
-  <summary><h3>Q: Every Other Run After the First?</h3></summary><br>
+  <summary><h3>Q: Every Other Run After the First? How to make it double-clicked on my Desktop?</h3></summary><br>
 
 > Just double-click `START.sh` or run `./START.sh` in the terminal.    
 > The script will:    
@@ -162,7 +162,7 @@
 </details>
 
 <details>
-  <summary><h3>Q: How to Stop the App?</h3></summary><br>
+  <summary><h3>Q: How to Stop the App? What If I want to Remove/Uninstall It?</h3></summary><br>
 
 > In the terminal window where `START.sh` is running:         
 > - **Press Enter once** → begins shutdown    
@@ -207,7 +207,7 @@ Close your terminal and open a fresh one. The PATH update from the Node.js insta
 ---
 
 <details>
-  <summary><h3>Q: What Gets Installed on Your System?</h3></summary>
+  <summary><h3>Q: What Gets Installed on The System? How Do I know It is Save?</h3></summary>
 
 > | Tool | Location | Can be removed? |
 > |---|---|---|
@@ -221,7 +221,7 @@ Close your terminal and open a fresh one. The PATH update from the Node.js insta
 </details>
 
 <details>
-  <summary><h3>Q: Want to Switch to a Different Model Later?</h3></summary>
+  <summary><h3>Q: Want to Switch to a Different Model Later? What if I have already downloaded models in my system?</h3></summary>
 
 > Open `START.sh` in any text editor and find this line near the top:   
 > ```bash
