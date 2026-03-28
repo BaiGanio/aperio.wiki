@@ -250,16 +250,5 @@ Close your terminal and open a fresh one. The PATH update from the Node.js insta
 
 > Save the file and run `./START.sh` again. The full setup flow will run once more, letting you pick a new model. After that, the script patches itself again with the new choice.
 </details>
-## 
 
-
-
-
-
-
-
-
-
-
-
-
+---
