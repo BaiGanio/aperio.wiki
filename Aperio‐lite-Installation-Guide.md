@@ -1,7 +1,7 @@
 [[📖 README|https://github.com/BaiGanio/aperio?#readme]] | [[🏠 Home|Home]]
 # How to Install & Use
 
-> Everything runs locally on your machine.
+> Everything runs locally on your machine.   
 > No cloud. No subscriptions. No data leaving your computer.   
 > ❗ Windows instructions are currently in progress. This page will be updated once we are ready.
 ---
