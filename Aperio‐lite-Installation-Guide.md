@@ -39,9 +39,8 @@
 > That's it. The script takes over from here. Read below to understand exactly what it does and why.
 </details>
 
+<a name="first-run"></a>
 <details>
-
-  <a name="first-run"></a>
   <summary><h2>Q: What Happens on First Run?</h2></summary><br>
 
 > ### Step 1 — Port Check   
