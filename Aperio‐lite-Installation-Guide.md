@@ -15,106 +15,82 @@
 | **Disk space** | Between 3 GB and 20 GB free, depending on the AI model the script selects for your machine *(see the Model Tiers section below)* |
 | **RAM** | 4 GB minimum. More RAM = smarter AI model selected automatically. |
 
-No technical knowledge required. The script handles everything.
+> NOTE: No technical knowledge required. The script handles everything.
 
 ---
 
-## How to Run It — First Time
+<details>
+  <summary><h2>Q: How to Run It?</h2></summary><br>
 
-1. Open a Terminal window.
+> 1. Open a Terminal window.
+> 2. Navigate to the folder where `START.sh` lives:
+>   ```bash
+>   cd /path/to/aperio-lite
+>   ```
+> 3. Make the script executable (one time only):
+>   ```bash
+>   chmod +x START.sh
+>   ```
+> 4. Run it:
+>   ```bash
+>    ./START.sh
+>   ```
 
-2. Navigate to the folder where `START.sh` lives:
-   ```bash
-   cd /path/to/aperio-lite
-   ```
+> That's it. The script takes over from here. Read below to understand exactly what it does and why.
+</details>
 
-3. Make the script executable (one time only):
-   ```bash
-   chmod +x START.sh
-   ```
+<details>
+  <summary><h2>Q: What Happens on First Run?</h2></summary><br>
 
-4. Run it:
-   ```bash
-   ./START.sh
-   ```
+> ### Step 1 — Port Check   
+> The app runs on port `31337`. The script checks whether anything else is already using that port.   
+> If the port is busy, you'll be asked:   
+>   ```bash
+>   Port 31337 is busy. Kill existing process and restart? (y/n)
+>   ```    
+> **Y** — stops the conflicting process and continues   
+> **N** — exits safely so you can investigate first   
 
-That's it. The script takes over from here. Read below to understand exactly what it does and why.
+> **Why?** - Two servers can't share the same port. This prevents a silent failure where the app starts but is unreachable.
 
----
+> ### Step 2 — Node.js Check  
+> The app's server is written in JavaScript, so it needs Node.js (version 18 or newer) to run.   
+> If Node.js is missing, you'll be asked if you want to install it. Choosing **Y** installs it automatically using your system's package manager — Homebrew on macOS, NodeSource on Linux.  
 
-## What Happens on First Run
+> **Why?** - Node.js is the runtime engine — without it, the server simply cannot start.
 
-### Step 1 — Port Check
+> ### Step 3 — Ollama Check   
+> Ollama is the tool that runs AI language models locally on your machine. It's what allows Aperio-lite to work completely offline after setup.   
+> If Ollama is missing, you'll be asked if you want to install it. Choosing **Y** runs the official Ollama installer automatically.    
 
-The app runs on port `31337`. The script checks whether anything else is already using that port.
+> **Why?** - Ollama is the engine that powers all AI features. It manages downloading, running, and communicating with the language model.
 
-If the port is busy, you'll be asked:
-```
-Port 31337 is busy. Kill existing process and restart? (y/n)
-```
+> ### Step 4 — Starting the Ollama Server
+> Once Ollama is installed, its background service needs to be running before any model can be used. The script checks if it's already active by pinging it on port `11434`.       
+> If it's not running, the script starts it automatically and waits up to 20 seconds for it to become ready.      
 
-- **Y** — stops the conflicting process and continues
-- **N** — exits safely so you can investigate first
+> **Why?** - Ollama operates as a local API server. The app sends requests to it just like a web request, so it must be listening before anything else can happen.
 
-> **Why:** Two servers can't share the same port. This prevents a silent failure where the app starts but is unreachable.
+> ### Step 5 — Hardware Analysis & Model Selection   
+> The script reads your total RAM and free disk space, then suggests the best AI model your machine can run comfortably.       
+> | RAM | Model selected | Download size |   
+> |---|---|---|
+> | 4 GB or less | `qwen2.5:3b` | ~2 GB |
+> | 5 – 8 GB | `llama3.1:8b` | ~5 GB |
+> | 9 – 12 GB | `qwen3:8b` | ~5 GB |
+> | 16 – 31 GB | `qwen3:14b` | ~9 GB |
+> | 32 GB+ | `deepseek-r1:32b` | ~19 GB |   
+> You'll see a hardware summary and be asked:  
+>   ```bash
+>   👉 Use the Best Fit model above? (y/n)
+>   ```    
+>  - **Y** — proceeds with the recommended model
+>  - **N** — opens a manual selection menu where you can pick any tier yourself
+> If you pick a model larger than your RAM supports, the script will warn you that it will run very slowly and ask for confirmation before continuing.   
 
----
+> **Why?** - Running a model that's too large for your RAM forces the system to use slow disk swap, making the AI essentially unusable. The auto-selection ensures a good experience out of the box.
+</details>
 
-### Step 2 — Node.js Check
-
-The app's server is written in JavaScript, so it needs Node.js (version 18 or newer) to run.
-
-If Node.js is missing, you'll be asked if you want to install it. Choosing **Y** installs it automatically using your system's package manager — Homebrew on macOS, NodeSource on Linux.
-
-> **Why:** Node.js is the runtime engine — without it, the server simply cannot start.
-
----
-
-### Step 3 — Ollama Check
-
-Ollama is the tool that runs AI language models locally on your machine. It's what allows Aperio-lite to work completely offline after setup.
-
-If Ollama is missing, you'll be asked if you want to install it. Choosing **Y** runs the official Ollama installer automatically.
-
-> **Why:** Ollama is the engine that powers all AI features. It manages downloading, running, and communicating with the language model.
-
----
-
-### Step 4 — Starting the Ollama Server
-
-Once Ollama is installed, its background service needs to be running before any model can be used. The script checks if it's already active by pinging it on port `11434`.
-
-If it's not running, the script starts it automatically and waits up to 20 seconds for it to become ready.
-
-> **Why:** Ollama operates as a local API server. The app sends requests to it just like a web request, so it must be listening before anything else can happen.
-
----
-
-### Step 5 — Hardware Analysis & Model Selection
-
-The script reads your total RAM and free disk space, then suggests the best AI model your machine can run comfortably.
-
-| RAM | Model selected | Download size |
-|---|---|---|
-| 4 GB or less | `qwen2.5:3b` | ~2 GB |
-| 5 – 8 GB | `llama3.1:8b` | ~5 GB |
-| 9 – 12 GB | `qwen3:8b` | ~5 GB |
-| 16 – 31 GB | `qwen3:14b` | ~9 GB |
-| 32 GB+ | `deepseek-r1:32b` | ~19 GB |
-
-You'll see a hardware summary and be asked:
-```
-👉 Use the Best Fit model above? (y/n)
-```
-
-- **Y** — proceeds with the recommended model
-- **N** — opens a manual selection menu where you can pick any tier yourself
-
-If you pick a model larger than your RAM supports, the script will warn you that it will run very slowly and ask for confirmation before continuing.
-
-> **Why:** Running a model that's too large for your RAM forces the system to use slow disk swap, making the AI essentially unusable. The auto-selection ensures a good experience out of the box.
-
----
 
 ### Step 6 — Downloading the AI Model
 
