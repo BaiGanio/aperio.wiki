@@ -1,8 +1,9 @@
-[[📖 README|https://github.com/BaiGanio/aperio?#readme]] | [[🏠 Home|Home]]
-# How to Install & Use
+[📖 README](https://github.com/BaiGanio/aperio?#readme) | [🏠 WIKI](https://github.com/BaiGanio/aperio/wiki)
+# How to Install & Use Aperio-lite
 
 > Everything runs locally on your machine.   
 > No cloud. No subscriptions. No data leaving your computer.   
+> NOTE: No technical knowledge required. The script handles everything.
 > ❗ Windows instructions are currently in progress. This page will be updated once we are ready.
 ---
 
@@ -11,16 +12,16 @@
 | Requirement | Details |
 |---|---|
 | **Operating system** | macOS or Linux *(Windows users: run `START.ps1` in PowerShell instead)* |
-| **Internet** | Required only during first-time setup to download the AI model and dependencies. After that, everything works fully offline. |
-| **Disk space** | Between 3 GB and 20 GB free, depending on the AI model the script selects for your machine *(see the Model Tiers section below)* |
+| **Internet** | During the first-time setup to download the AI model and dependencies. |
+| **No Internet?** | Everything works fully offline. NOTE: `fetch_url` tool will won't work. |
+| **Disk space** | Between 3 GB and 20 GB free, depending on the AI model |
+| **How to choose?** | The script selects `Best Fit` for your machine *(see the Model Tiers section below)* |
 | **RAM** | 4 GB minimum. More RAM = smarter AI model selected automatically. |
 
-> NOTE: No technical knowledge required. The script handles everything.
-
 ---
- 
+
 <details>
-  <summary><h2>Q: How to Run It?</h2></summary><br>
+  <summary><h3>Q: How to Run It?</h3></summary><br>
 
 > 1. Open a Terminal window.
 > 2. Navigate to the folder where `START.sh` lives:
@@ -66,14 +67,14 @@
 > If Ollama is missing, you'll be asked if you want to install it. Choosing **Y** runs the official Ollama installer automatically.    
 
 > **Why?** - Ollama is the engine that powers all AI features. It manages downloading, running, and communicating with the language model.   
-> <a href="#first-run">Back to top</a>  
+> <p align="right">[<a href="#first-run">Back to top ↑</a>]</p>
 
 > ### Step 4 — Starting the Ollama Server
 > Once Ollama is installed, its background service needs to be running before any model can be used. The script checks if it's already active by pinging it on port `11434`.       
 > If it's not running, the script starts it automatically and waits up to 20 seconds for it to become ready.      
 
 > **Why?** - Ollama operates as a local API server. The app sends requests to it just like a web request, so it must be listening before anything else can happen.   
-> <a href="#first-run">Back to top</a>  
+> <p align="right">[<a href="#first-run">Back to top ↑</a>]</p>
 
 > ### Step 5 — Hardware Analysis & Model Selection   
 > The script reads your total RAM and free disk space, then suggests the best AI model your machine can run comfortably.       
@@ -93,7 +94,8 @@
 > If you pick a model larger than your RAM supports, the script will warn you that it will run very slowly and ask for confirmation before continuing.   
 
 > **Why?** - Running a model that's too large for your RAM forces the system to use slow disk swap, making the AI essentially unusable. The auto-selection ensures a good experience out of the box.   
-> <a href="#first-run">Back to top</a>  
+> <p align="right">[<a href="#first-run">Back to top ↑</a>]</p>
+
 </details>
 
 
