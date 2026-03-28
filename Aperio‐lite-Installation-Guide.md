@@ -1,3 +1,4 @@
+[[📖 README|https://github.com/BaiGanio/aperio?#readme]] | [[🏠 Home|Home]]
 # How to Install & Use
 
 > Everything runs locally on your machine.
