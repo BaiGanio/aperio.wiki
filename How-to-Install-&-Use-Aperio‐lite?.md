@@ -16,6 +16,35 @@
 > ❗NOTE: Windows instructions are currently in progress. This page will be updated once we are ready.
 ---
 
+> OPTION: EASY (MacOS/Linux)
+
+> - Download the latest version, unzip and open in `Finder`.
+> - Look for file name called `start.sh`.
+> - Mark it, right click on it and select `Make Alias`.
+> - Name the new file `Aperio` or by your choice.
+> - Drag the alias to the Desktop folder on the left sidebar in Finder.
+>   - ❗Dragging to the Desktop itself wont work. Should be in Finder app.
+> - Just double-click the file on the Desktop like a normal app!
+> - Follow the installation instructions - (one-time setup)
+> - The application will automatically open the default browser at `http://localhost:31337`
+
+---
+
+> OPTION: TECHNICAL (MacOS/Linux)
+
+> Open terminal in the project root
+> Run `chmod +x START.sh` - grant permission to the main script just in case
+> Follow the installation instructions - (one-time setup)
+> Open browser at `http://localhost:31337`
+
+> Q: Future use?
+
+> - Just double-click the file in Finder like a normal app!
+> - If you have made an Alias, same - double click from Desktop
+> - For a terminal geeks - `./start.sh` in the project root
+
+---
+
 ### Q: How to Run It? What Are the Requirements?
 ### A: You Do Not Need Additional Software or/and Hardware Acceleration.
 <details>
