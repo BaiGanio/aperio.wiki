@@ -2,6 +2,17 @@
 
 ---
 
+| Quick Links |
+|---|
+| [🏠 Home](Home) |
+| [📖 README](https://github.com/BaiGanio/aperio/blob/master/README.md) |
+| [📚 Docs]() |
+| [🛠️ Troubleshooting](Troubleshooting) |
+| [🚀 Roadmap](Roadmap) |
+| [🔸 FAQ](https://github.com/BaiGanio/aperio/discussions/14) |
+
+---
+
 **Quick Links**
 - [🏠 Home](Home)
 - [📖 README](https://github.com/BaiGanio/aperio/blob/master/README.md)
