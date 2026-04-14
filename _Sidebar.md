@@ -23,6 +23,7 @@
 **Core Features**
 - [📦 The Package](The-Package)
 - [🔢 Embeddings](Embeddings)
+- [🚫 Path Safety](Path-Safety)
 
 ---
 
