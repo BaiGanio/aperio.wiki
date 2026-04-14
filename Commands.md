@@ -14,7 +14,7 @@
 |---|---|---|
 | 🏠 **Chat local** | ☁️ **Chat cloud** | 💬 **Chat** |
 | `npm run chat:local` | `npm run chat:cloud` | `npm run chat` |
-| Runs chat using Ollama (local AI) on port 31338 | Runs chat using Anthropic AI on port 3000 | Uses defaults from `.env` or, if not preset - `.env.example` |   
+| Runs chat using Ollama (local AI) on port 31338. Works as proxy or as standalone. | Runs chat using Anthropic AI on port 3000 | Uses defaults from `.env` or, if not preset - `.env.example` |   
 
 <br/>   
 
