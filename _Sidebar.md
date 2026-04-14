@@ -1,7 +1,7 @@
 | **✨ Aperio** · Quick Links |
 |---|
 | [🏠 Home](Home) |
-| [📖 README](https://github.com/BaiGanio/aperio/blob/master/README.md) |
+| [📖 README](https://github.com/BaiGanio/aperio?#readme) |
 | [📚 Docs]() |
 | [🛠️ Troubleshooting](Troubleshooting) |
 | [🚀 Roadmap](Roadmap) |
