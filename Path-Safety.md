@@ -1,3 +1,1 @@
-[[📖 README|https://github.com/BaiGanio/aperio/blob/master/README.md]] | [[🏠 Home|Home]]
-
-We are working on it...
+> 🚧 Still building this out. Some pages are rough — bear with us.
