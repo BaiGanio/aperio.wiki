@@ -7,7 +7,7 @@
 | | | |
 |---|---|---|
 | 🚀 **Start** | ☁️ **Start cloud** | 🏠 **Start local** |
-| `npm run start` | `npm run start:cloud` | `npm run start:local` |
+| ```npm run start``` | ```npm run start:cloud``` | `npm run start:local` |
 | Spins up the main server with default settings | Runs against Anthropic's API on port 3000 | Runs Ollama locally on port 31337 |
 
 | | | |
