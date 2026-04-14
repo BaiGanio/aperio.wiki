@@ -1,14 +1,14 @@
 <h1 align="center">✨ Aperio</h1>
 
-📖 [README](README)       
-🗺️ [Roadmap](Roadmap)
+#### 📖 [README](README)       
+#### 🗺️ [Roadmap](Roadmap)
 
 ---
 
 <h1 align="center">🔰 Getting Started</h1>
 
-- 🏗️ [Architecture](Architecture)     
-- 🔌 [MCP Tools](MCP-Tools)    
+#### 🏗️ [Architecture](Architecture)     
+#### 🔌 [MCP Tools](MCP-Tools)    
 - 📚 [MCP Tools Guide](MCP-Tools-Guide)    
 - 🤖 [AI Agents Comparison](AI-Agents-Comparison)   
 - ⌨️ [Commands](Commands)   
