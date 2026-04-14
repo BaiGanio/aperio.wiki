@@ -1,4 +1,5 @@
 <h1 align="center">The Package</h1>
+> 🚧 Still building this out. Some pages are rough — bear with us.
 
 ### 🧠 Persistent Memory
 7 structured types survive every conversation, every tool, every session:
