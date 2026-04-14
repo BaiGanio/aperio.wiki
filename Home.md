@@ -1,8 +1,7 @@
-# 🧐 Hey, welcome to Aperio
+# Hey, welcome to ✨ Aperio wiki 🧐
 
-Aperio gives your AI agents a shared memory — so they actually remember 
-things across sessions, tools, and teammates. Think of it as a brain 
-your whole team can plug into.
+Aperio gives your AI agents a shared memory — so they actually remember things across sessions, tools, and teammates. 
+> Think of it as a brain even your whole team can plug into.
 
 > 🚧 Still building this out. Some pages are rough — bear with us.
 
