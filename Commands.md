@@ -20,8 +20,11 @@
 |---|---|
 | ☁️ **Chat cloud** | 🏠 **Chat local** |
 | `npm run chat:cloud` | `npm run chat:local` |
-| Chat via Anthropic API on port 3000 | Chat via Ollama on port 31338 |
+| Chat via Anthropic API on port 3000 | Chat via Ollama on port 31338 |   
 
+<br/>   
+
+> 💡 Both instances (local and cloud) can run simultaneously and share the same memory database.  
 ---
 
 ## Tests
@@ -43,9 +46,5 @@
 | 💾 **Backfill** | 🧠 **Memory** | 📊 **Coverage** |
 | `npm run test:backfill` | `npm run test:memory` | `npm run coverage` |
 | Tests backfill logic for existing data | Tests memory tool retrieval and storage | Generates lcov + text coverage report |
-
----
-
-> 💡 Both instances (local and cloud) can run simultaneously and share the same memory database.   
 
 ---
