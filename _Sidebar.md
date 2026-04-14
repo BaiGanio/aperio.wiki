@@ -8,6 +8,7 @@
 - [📚 Docs]()   
 - [🛠️ Troubleshooting](Troubleshooting) 
 - [🚀 Roadmap](Roadmap)
+- [🔸 FAQ](https://github.com/BaiGanio/aperio/discussions/14)
 
 ---
 
