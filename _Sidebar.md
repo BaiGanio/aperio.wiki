@@ -1,4 +1,4 @@
-**✨ Aperio** · [Home](Home)
+**✨ Aperio** · Documentation & Wiki
 
 ---
 
