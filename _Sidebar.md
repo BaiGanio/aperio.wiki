@@ -26,8 +26,8 @@
 ---
 
 **Build On Top**
-- [🛠️ Custom Tools](Tools)
-- [🧩 UI Plugins](Plugins)
+- [🛠️ Custom Tools](Custom-Tools)
+- [🧩 UI Plugins](UI-Plugins)
 - [👥 Team Setup](Team-Setup)
 
 ---
