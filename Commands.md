@@ -9,12 +9,18 @@
 | 🚀 **Start** | ☁️ **Start cloud** | 🏠 **Start local** |
 | `npm run start` | `npm run start:cloud` | `npm run start:local` |
 | Spins up the main server with default settings | Runs against Anthropic's API on port 3000 | Runs Ollama locally on port 31337 |
+
+| | | |
+|---|---|---|
 | 🪶 **Start lite** | 🔌 **MCP** | 💬 **Chat** |
 | `npm run start:lite` | `npm run mcp` | `npm run chat` |
-| Lightweight mode — Ollama + LanceDB, skips RAM check | Starts the MCP server for agent tool access | Opens the chat interface with default settings |
-| ☁️ **Chat cloud** | 🏠 **Chat local** | |
-| `npm run chat:cloud` | `npm run chat:local` | |
-| Chat via Anthropic API on port 3000 | Chat via Ollama on port 31338 | |
+| Lightweight mode — Ollama + LanceDB | Starts the MCP server for agent tool access | Opens the chat interface with default settings |
+
+| | |
+|---|---|
+| ☁️ **Chat cloud** | 🏠 **Chat local** |
+| `npm run chat:cloud` | `npm run chat:local` |
+| Chat via Anthropic API on port 3000 | Chat via Ollama on port 31338 |
 
 ---
 
