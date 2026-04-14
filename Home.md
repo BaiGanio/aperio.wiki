@@ -1,85 +1,38 @@
-# Welcome to Aperio
+# 🧐 Hey, welcome to Aperio
 
-> AI-powered shared memory for teams, agents, and workflows.
+Aperio gives your AI agents a shared memory — so they actually remember 
+things across sessions, tools, and teammates. Think of it as a brain 
+your whole team can plug into.
 
-⚠️ *Wiki is under active development — some pages may be incomplete.*
+> 🚧 Still building this out. Some pages are rough — bear with us.
 
 ---
 
-## Quick navigation
+## Where do you want to start?
 
-| 📖 Getting started | 🧩 Core features | 🏗️ Build on top |
+| | | |
 |---|---|---|
-| Architecture, commands, first setup | Memory types and embeddings | Tools, plugins, team setup |
-| [→ Start here](Architecture) | [→ Explore features](Memory) | [→ Extend Aperio](Tools) |
+| 👋 **Never used Aperio before?** | 🔍 **Already set up and looking for something?** | 🛠️ **Building something on top of Aperio?** |
+| Start with [Architecture](Architecture) to get the big picture of how it all fits together, then follow the [Aperio-lite install guide](Aperio-lite-Installation-Guide) to get up and running in minutes | Jump straight to [Commands](Commands) for a full reference, or head to the [MCP Tools Guide](MCP-Tools-Guide) for hands-on examples you can follow along with | Check out [Custom Tools](Tools) to extend Aperio with your own MCP tools, or [UI Plugins](Plugins) if you want to tweak the interface itself |
 
 ---
 
-## Getting started
+## What's in here
 
-<details>
-<summary>🏗️ Architecture & design decisions</summary>
-
-Brief description of what this page covers — design choices, system overview, why decisions were made.
-
-[Read more →](Architecture)
-</details>
-
-<details>
-<summary>🔌 MCP tools</summary>
-
-Available to Cursor, Windsurf, or any MCP-compatible agent.
-
-[Read more →](MCP-Tools)
-</details>
-
-<details>
-<summary>📚 MCP tools guide — extended examples</summary>
-
-Step-by-step examples of how to use Aperio with real workflows.
-
-[Read more →](MCP-Tools-Guide)
-</details>
-
-<details>
-<summary>⌨️ Commands</summary>
-
-Full reference of available CLI commands.
-
-[Read more →](Commands)
-</details>
+| | | |
+|---|---|---|
+| 🏗️ **[Architecture](Architecture)** | 🔌 **[MCP Tools](MCP-Tools)** | 📚 **[MCP Tools Guide](MCP-Tools-Guide)** |
+| How Aperio is structured under the hood — storage layers, memory flow, and the design choices that shaped it | The full list of MCP tools Aperio exposes. Drop it into Cursor, Windsurf, or any MCP-compatible agent and start querying memory immediately | Hands-on examples of Aperio in real workflows — what to call, when, and why. Good first stop if docs feel too abstract |
+| 🤖 **[AI Agents Comparison](AI-Agents-Comparison)** | ⌨️ **[Commands](Commands)** | 📦 **[Aperio-lite Install](Aperio-lite-Installation-Guide)** |
+| Side-by-side breakdown of supported agents — capabilities, limits, and which one actually fits your use case | Every CLI command Aperio ships with, what it does, and when to reach for it | Step-by-step guide to getting the lightweight version running. Fewer dependencies, same core memory features |
+| 🧠 **[Memory Types](Memory)** | 🔢 **[Embeddings](Embeddings)** | 🛠️ **[Custom Tools](Tools)** |
+| Episodic, semantic, and working memory — what each one stores, how they differ, and when Aperio uses which | How Aperio vectorizes context and retrieves the right memories at the right time. Covers models, chunking, and similarity search | Add your own MCP tools on top of Aperio. Covers structure, registration, and how to make them memory-aware |
+| 🧩 **[UI Plugins](Plugins)** | 👥 **[Team Setup](Team-Setup)** | |
+| Extend or restyle the chat interface with custom plugin components | Configure Aperio as a shared memory layer for your whole team — roles, access, and keeping context in sync across people and agents | |
 
 ---
 
-## Core features
-
-| Feature | What it does |
-|---|---|
-| [🧠 Memory types](Memory) | Episodic, semantic, and working memory explained |
-| [🔢 Embeddings](Embeddings) | How Aperio vectorizes and retrieves context |
-
----
-
-## Build on top
-
-| | |
-|---|---|
-| [🛠️ Custom tools](Tools) | Add your own MCP tools to Aperio |
-| [🧩 UI plugins](Plugins) | Extend the chat interface |
-| [👥 Team setup](Team-Setup) | Make Aperio your team's shared memory |
-
----
-
-## Install
-
-```bash
-npm install aperio-lite
-```
-
-[![Install guide](https://img.shields.io/badge/Aperio--lite_install_guide-📦-7F77DD?style=for-the-badge)](Aperio-lite-Installation-Guide)
-
----
-
-*Questions? Check [Troubleshooting](Troubleshooting) or open an issue.*
+*Something broken or missing? [Open an issue](https://github.com/BaiGanio/aperio/issues) 
+or check [Troubleshooting](Troubleshooting).*
 
 ---
