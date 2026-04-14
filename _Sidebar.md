@@ -5,6 +5,7 @@
 **Overview**
 - [📖 README](README)
 - [🗺️ Roadmap](Roadmap)
+- [🛠️ Troubleshooting](Troubleshooting) 
 
 ---
 
