@@ -11,7 +11,7 @@ Aperio gives your AI agents a shared memory — so they actually remember things
 
 | | | |
 |---|---|---|
-| **Never used Aperio before?** | **Just looking for something?** | **Building on top?** |
+| **Never used Aperio before?** | **Just looking for something useful?** | **Building on top?** |
 | Start with [Architecture](Architecture) to get the big picture of how it all fits together, then follow the [Aperio-lite install guide](Aperio-lite-Installation-Guide) to get up and running in minutes | Jump straight to [Commands](Commands) for a full reference, or head to the [MCP Tools Guide](MCP-Tools-Guide) for hands-on examples you can follow along with | Check out [Custom Tools](Tools) to extend Aperio with your own MCP tools, or [UI Plugins](Plugins) if you want to tweak the interface itself |
 
 ---
