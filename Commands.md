@@ -8,7 +8,7 @@
 |---|---|---|
 | 🏠 **Start local** |  🪶 **Start lite** |☁️ **Start cloud** |
 | `npm run start:local` | `npm run start:lite` | `npm run start:cloud` |
-|  Runs Ollama locally on port 31337 | Starts a lightweight version using Ollama with LanceDB | Runs against Anthropic's API on port 3000 |
+|  Runs Ollama locally on port 31337. Fallback to `lite` if Docker is not in use. | Starts a lightweight version using Ollama with LanceDB | Runs against Anthropic's API on port 3000 |
 
 | | | |
 |---|---|---|
