@@ -3,7 +3,7 @@
 ---
 
 **Overview**
-- [🏠 Home]()
+- [🏠 Home](Home)
 - [📖 README](README)
 - [📚 Docs]()   
 - [🛠️ Troubleshooting](Troubleshooting) 
