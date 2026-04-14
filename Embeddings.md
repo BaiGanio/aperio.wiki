@@ -1,4 +1,3 @@
-[[📖 README|https://github.com/BaiGanio/aperio?#readme]] | [[🏠 Home|Home]]
 <h1 align="center">Embeddings</h1>
 <h3 align="center">What an embedding actually is?</h3>
 
