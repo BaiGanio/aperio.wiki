@@ -1,6 +1,5 @@
-[[📖 README|https://github.com/BaiGanio/aperio?#readme]] | [[🏠 Home|Home]]
 <h1 align="center">MCP Tools (11)</h1>
-<h3 align="center">T~he same tools are available to the chat UI, Cursor, Windsurf, or any MCP-compatible agent.</h3>
+<h3 align="center">The same tools are available to the chat UI, Cursor, Windsurf, or any MCP-compatible agent.</h3>
 
 | Tool | Description |
 |---|---|
