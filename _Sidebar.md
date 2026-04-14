@@ -13,7 +13,7 @@
 
 **Getting Started**
 - [🏗️ Architecture & Design](https://github.com/BaiGanio/aperio/discussions/24)
-- [🔌 MCP Tools](https://github.com/BaiGanio/aperio/wiki/MPC-Tools)
+- [🔌 MCP Tools](MCP-Tools)
 - [📚 MCP Tools Guide](MCP-Tools-Guide)
 - [🤖 AI Agents Comparison](AI-Agents-Comparison)
 - [⌨️ Commands](Commands)
