@@ -24,9 +24,9 @@ Aperio gives your AI agents a shared memory — so they actually remember things
 | How Aperio is structured under the hood — storage layers, memory flow, and the design choices that shaped it | The full list of MCP tools Aperio exposes. Drop it into Cursor, Windsurf, or any MCP-compatible agent and start querying memory immediately | Hands-on examples of Aperio in real workflows — what to call, when, and why. Good first stop if docs feel too abstract |
 | 🤖 **[AI Agents Comparison](AI-Agents-Comparison)** | ⌨️ **[Commands](Commands)** | 📦 **[Aperio-lite Install](Aperio-lite-Installation-Guide)** |
 | Side-by-side breakdown of supported agents — capabilities, limits, and which one actually fits your use case | Every CLI command Aperio ships with, what it does, and when to reach for it | Step-by-step guide to getting the lightweight version running. Fewer dependencies, same core memory features |
-| 🧠 **[Memory Types](Memory)** | 🔢 **[Embeddings](Embeddings)** | 🛠️ **[Custom Tools](Tools)** |
+| 🧠 **[Memory Types](Memory-Types)** | 🔢 **[Embeddings](Embeddings)** | 🛠️ **[Custom Tools](Custom-Tools)** |
 | Episodic, semantic, and working memory — what each one stores, how they differ, and when Aperio uses which | How Aperio vectorizes context and retrieves the right memories at the right time. Covers models, chunking, and similarity search | Add your own MCP tools on top of Aperio. Covers structure, registration, and how to make them memory-aware |
-| 🧩 **[UI Plugins](Plugins)** | 👥 **[Team Setup](Team-Setup)** | |
+| 🧩 **[UI Plugins](UI-Plugins)** | 👥 **[Team Setup](Team-Setup)** | |
 | Extend or restyle the chat interface with custom plugin components | Configure Aperio as a shared memory layer for your whole team — roles, access, and keeping context in sync across people and agents | |
 
 ---
