@@ -9,16 +9,6 @@
 
 ---
 
-**Quick Links**
-- [🏠 Home](Home)
-- [📖 README](https://github.com/BaiGanio/aperio/blob/master/README.md)
-- [📚 Docs]()   
-- [🛠️ Troubleshooting](Troubleshooting) 
-- [🚀 Roadmap](Roadmap)
-- [🔸 FAQ](https://github.com/BaiGanio/aperio/discussions/14)
-
----
-
 **Getting Started**
 - [🏗️ Architecture & Design](https://github.com/BaiGanio/aperio/discussions/24)
 - [🔌 MCP Tools](MCP-Tools)
