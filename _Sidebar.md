@@ -1,7 +1,7 @@
 <h1 align="center">✨ Aperio</h1>
 
-- 📖 [README](README)       
-- 🗺️ [Roadmap](Roadmap)
+📖 [README](README)       
+🗺️ [Roadmap](Roadmap)
 
 ---
 
