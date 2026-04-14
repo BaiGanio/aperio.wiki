@@ -1,20 +1,20 @@
-**Aperio**    
-📖 [README](README)       
-🗺️ [Roadmap](Roadmap)
+<h1 align="center">✨ Aperio</h1>
+- 📖 [README](README)       
+- 🗺️ [Roadmap](Roadmap)
 
 ---
 
-**Getting Started**      
-🏗️ [Architecture](Architecture)     
-🔌 [MCP Tools](MCP-Tools)    
-📚 [MCP Tools Guide](MCP-Tools-Guide)    
-🤖 [AI Agents Comparison](AI-Agents-Comparison)   
-⌨️ [Commands](Commands)   
-📦 [Aperio-lite Install](Aperio-lite-Installation-Guide)    
+<h1 align="center">🔰 Getting Started</h1>
+- 🏗️ [Architecture](Architecture)     
+- 🔌 [MCP Tools](MCP-Tools)    
+- 📚 [MCP Tools Guide](MCP-Tools-Guide)    
+- 🤖 [AI Agents Comparison](AI-Agents-Comparison)   
+- ⌨️ [Commands](Commands)   
+- 📦 [Aperio-lite Install](Aperio-lite-Installation-Guide)    
 
 ---
 
-**Core Features**
+<h1 align="center">🧰 Core Features</h1>
 🧠 [Memory Types](Memory)
 🔢 [Embeddings](Embeddings)
 
