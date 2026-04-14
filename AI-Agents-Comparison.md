@@ -1,4 +1,3 @@
-[[📖 README|https://github.com/BaiGanio/aperio?#readme]] | [[🏠 Home|Home]]
 <h1 align="center"> Quick look on which AI agent is the 'best fit'.</h1>
 
 ## Model Specs
