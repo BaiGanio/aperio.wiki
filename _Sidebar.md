@@ -17,12 +17,14 @@
 ---
 
 <h1 align="center">🧰 Core Features</h1>
-🧠 [Memory Types](Memory)
-🔢 [Embeddings](Embeddings)
+
+- 🧠 [Memory Types](Memory)
+- 🔢 [Embeddings](Embeddings)
 
 ---
 
-**Build On Top**
-🛠️ [Custom Tools](Tools)
-🧩 [UI Plugins](Plugins)
-👥 [Team Setup](Team-Setup)
+<h1 align="center">🏛️ Build On Top</h1>
+
+- 🛠️ [Custom Tools](Tools)
+- 🧩 [UI Plugins](Plugins)
+- 👥 [Team Setup](Team-Setup)
