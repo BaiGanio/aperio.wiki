@@ -21,7 +21,7 @@
 ---
 
 **Core Features**
-- [🧠 Memory Types](Memory)
+- [🧠 Memory Types](Memory-Types)
 - [🔢 Embeddings](Embeddings)
 
 ---
