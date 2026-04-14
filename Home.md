@@ -15,7 +15,7 @@ Aperio gives your AI agents a shared memory — so they actually remember things
 
 ---
 
-## What's in here
+## What's in here?
 
 | | | |
 |---|---|---|
