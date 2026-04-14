@@ -21,7 +21,7 @@
 ---
 
 **Core Features**
-- [🧠 Memory Types](Memory-Types)
+- [📦 The Package](The-Package)
 - [🔢 Embeddings](Embeddings)
 
 ---
