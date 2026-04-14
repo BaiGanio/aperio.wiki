@@ -4,7 +4,7 @@
 
 **Overview**
 - [🏠 Home](Home)
-- [📖 README](README)
+- [📖 README](https://github.com/BaiGanio/aperio/blob/master/README.md)
 - [📚 Docs]()   
 - [🛠️ Troubleshooting](Troubleshooting) 
 - [🚀 Roadmap](Roadmap)
