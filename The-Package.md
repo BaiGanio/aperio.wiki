@@ -1,5 +1,4 @@
-[[📖 README|https://github.com/BaiGanio/aperio?#readme]] | [[🏠 Home|Home]]
-<h1 align="center">Features</h1>
+<h1 align="center">The Package</h1>
 
 ### 🧠 Persistent Memory
 7 structured types survive every conversation, every tool, every session:
@@ -22,9 +21,5 @@ One-click JSON export of all your memories. Confirmation before download.
 
 ### 🗑️ Delete Memories
 Hover any memory card to reveal a trash icon. No page reload needed.
-
-<p align="right">
-  [<a href="#top">Back to top ↑</a>]
-</p>
 
 ---
