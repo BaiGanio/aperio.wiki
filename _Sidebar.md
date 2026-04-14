@@ -3,9 +3,11 @@
 ---
 
 **Overview**
+- [🏠 Home]()
 - [📖 README](README)
-- [🗺️ Roadmap](Roadmap)
+- [📚 Docs]()   
 - [🛠️ Troubleshooting](Troubleshooting) 
+- [🚀 Roadmap](Roadmap)
 
 ---
 
