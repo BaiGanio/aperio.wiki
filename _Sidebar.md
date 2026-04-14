@@ -1,8 +1,4 @@
-**✨ Aperio** · Documentation & Wiki
-
----
-
-| Quick Links |
+| **✨ Aperio** · Documentation & Wiki |
 |---|
 | [🏠 Home](Home) |
 | [📖 README](https://github.com/BaiGanio/aperio/blob/master/README.md) |
