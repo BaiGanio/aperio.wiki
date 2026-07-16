@@ -27,7 +27,7 @@ excludes weekends
 | ✅ Done | Release 2.0 - initial push | 2026-01-01 | 2026-04-01 | 4 / 4 |
 | ✅ Done | Release 3.0 - Aperio Feedback Changes | 2026-04-02 | 2026-06-14 | 15 / 15 |
 | 🔄 In progress | Release 4.0 - Aperio as Team Ready out of the box | 2026-06-15 | 2026-12-08 | 7 / 8 |
-| 🔜 Upcoming | Release 5.0 - Aperio-live | 2026-12-09 | 2027-04-01 | 6 / 8 |
+| 🔜 Upcoming | Release 5.0 - Aperio-live | 2026-12-09 | 2027-04-01 | 6 / 10 |
 
 ## Notes
 
