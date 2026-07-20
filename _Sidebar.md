@@ -1,8 +1,11 @@
+<sub></sub>
+
+<h3 align="center">✨ Aperio • v0.67.5 • <a href="https://github.com/BaiGanio/aperio/discussions">💬 Join Discussion</a></h3>
+
 | **✨ Aperio** · Quick Links |
 |---|
 | [🏠 Home](Home) |
 | [📖 README](https://github.com/BaiGanio/aperio?#readme) |
-| [📚 Docs]() |
 | [🛠️ Troubleshooting](Troubleshooting) |
 | [🚀 Roadmap](Roadmap) |
 | [🔸 FAQ](https://github.com/BaiGanio/aperio/discussions/14) |
@@ -11,20 +14,19 @@
 ---
 
 **Getting Started**
-- [🏗️ Architecture & Design](https://github.com/BaiGanio/aperio/discussions/24)
-- [🔌 MCP Tools](MCP-Tools)
-- [📚 MCP Tools Guide](MCP-Tools-Guide)
-- [🤖 AI Agents Comparison](AI-Agents-Comparison)
+- [📦 Aperio-lite Install](How-to-Install-&-Use-Aperio‐lite?)
 - [⌨️ Commands](Commands)
-- [📦 Aperio-lite Install](Aperio-lite-Installation-Guide)
+- [🤖 AI Agents Comparison](AI-Agents-Comparison)
+- [📚 MCP Tools Guide](MCP-Tools-Guide)
 
 ---
 
 **Core Features**
-- [📦 The Package](The-Package)
+- [🔌 MCP Tools](MCP-Tools)
 - [🔢 Embeddings](Embeddings)
+- [📦 The Package](The-Package)
 - [🦺 Path Safety](Path-Safety)
-- [🚫 Privacy](Privacy) 
+- [🚫 Privacy](Privacy)
 
 ---
 
@@ -32,5 +34,6 @@
 - [🛠️ Custom Tools](Custom-Tools)
 - [🧩 UI Plugins](UI-Plugins)
 - [👥 Team Setup](Team-Setup)
+- [🏗️ Build On Top](Build-On-Top)
 
 ---

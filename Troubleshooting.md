@@ -1,75 +1,111 @@
 [[📖 README|https://github.com/BaiGanio/aperio?#readme]] | [[🏠 Home|Home]]
-## Use this to troubleshoot ✨ Aperio
 
-### What a healthy startup looks like
+# Troubleshooting ✨ Aperio
+
+## What a healthy startup looks like
+
 ```
-🤖 Provider: Ollama (qwen3) @ http://localhost:11434
-✅ Connected to Aperio database
-✅ pgvector enabled — semantic search active (12/12 memories embedded)
-🧠 Aperio MCP server v2.0 running
-✅ MCP server connected
-✦ Aperio running at http://localhost:3001
+✦ Aperio v0.67.5 starting
+✅ Express server listening on http://127.0.0.1:31337
+✅ Connected to Aperio database (SQLite)
+✅ Embeddings ready (transformers)
+✅ MCP server registered (38 tools)
+🧠 Provider: llama.cpp @ http://127.0.0.1:8080
+✦ Aperio running — browser should open...
 ```
-If all five lines appear — you're good.
 
-ISSUE: **Semantic search not working / full-text fallback**
-- Run `backfill my embeddings` in the chat after first launch
-- Check that your embedding model is pulled: `ollama pull mxbai-embed-large`
-- Verify `.env` has: `OLLAMA_EMBEDDING_MODEL=mxbai-embed-large`
-- At startup you should see: `✅ pgvector enabled — semantic search active (X/Y memories embedded)`
-- If you see `⚠️ no embeddings yet` — run backfill
+If all lines appear without errors — you're good.
 
-ISSUE: **Embeddings dimension mismatch**
-- `nomic-embed-text` → 768 dims — incompatible with default `vector(1024)` schema
-- `mxbai-embed-large` → 1024 dims — use this for local embeddings
-- Voyage AI → 1024 dims — compatible out of the box
+---
 
-ISSUE: **Port already in use**
+## Common issues
+
+### Port already in use
+
 ```bash
-# Kill whatever is running on the port
-lsof -ti:3001 | xargs kill -9   # local
-lsof -ti:3000 | xargs kill -9   # cloud
-```
-- Or change the port in `.env`:
-```env
-PORT=3002
+# Kill whatever is running on port 31337
+lsof -ti:31337 | xargs kill -9
+
+# Or change the port in .env:
+# PORT=31338
 ```
 
-ISSUE: **Ollama not running**
+### llama.cpp not starting
+
+Aperio vendors its own `llama-server` binary. If it fails:
+
+- **Check model availability**: The first run downloads the model. Ensure disk space (~2 GB for a 3B model, ~15 GB for a 30B model).
+- **RAM insufficient**: The default model requires ~6 GB. Try a smaller model:
+  ```env
+  LLAMACPP_MODEL=Qwen/Qwen2.5-3B-Instruct-GGUF:Q4_K_M
+  ```
+- **Binary not found**: Re-run the bootstrap:
+  ```bash
+  npm run start:local
+  ```
+
+### Database errors
+
+**SQLite** (default):
+- Location: `var/aperio.db`
+- Corruption: Delete the file and restart — Aperio recreates it and re-migrates
+
+**Postgres** (optional):
+- Ensure Docker is running
+- ```bash
+  docker compose -f docker/docker-compose.yml --env-file .env up -d
+  npm run migrate
+  ```
+- Hosted Postgres (Supabase, Neon, etc.): Set `DB_BACKEND=postgres` and `DATABASE_URL` explicitly
+
+### Embeddings not working
+
+Transformers.js embeddings (default) — no setup needed:
 ```
-Error: Ollama is not running at http://localhost:11434
-```
-- Fix:
-```bash
-ollama serve          # start Ollama
-ollama pull llama3.1  # make sure your model is pulled
+✅ Embeddings ready (transformers)
 ```
 
-ISSUE: **pgvector extension missing**
-```
-⚠️  pgvector not found — using full-text search only
-```
-- Fix — the Docker image includes pgvector by default. If you're using a custom Postgres instance:
-```bash
-# Inside your Postgres container
-CREATE EXTENSION IF NOT EXISTS vector;
-```
-- Or restart with the correct image:
-```bash
-cd docker && docker compose down && docker compose up -d
-```
+If you see warnings:
+- **First run**: The transformers model downloads on first use (~200 MB). Ensure network connectivity.
+- **Cache location**: `~/.cache/aperio/transformers/`
 
-ISSUE: **MCP server not connecting**
+### MCP server not connecting
+
 ```
 Error: spawn node ENOENT
 ```
-- Fix — Node.js is not in PATH or not installed:
-```bash
-node --version  # should be 18+
+- Node.js is not in PATH or not installed: `node --version` (should be 18+)
+
+### Semantic search not working
+
 ```
+⚠️ no embeddings yet
+```
+- Run `backfill_embeddings` via chat or MCP:
+  ```
+  Backfill my embeddings.
+  ```
+
+### Settings not applying
+
+Changes in the Settings overlay are saved to the database. Restart the app to apply them (a banner reminds you).  
+To make `.env` override the database: set `APERIO_CONFIG_PRECEDENCE=env`
+
+### UI locale issues
+
+```
+npm run i18n:check
+```
+Run from the repo root to check for missing or stale translations across all 26 supported locales.
+
+---
+
+## Getting help
+
+- [FAQ](https://github.com/BaiGanio/aperio/discussions/14)
+- [GitHub Discussions](https://github.com/BaiGanio/aperio/discussions)
+- [File an issue](https://github.com/BaiGanio/aperio/issues)
 
 <p align="right">
   [<a href="#top">Back to top ↑</a>]
 </p>
-
----

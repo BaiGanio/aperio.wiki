@@ -1,41 +1,104 @@
-<h1 align="center">Embeddings</h1>
-<h3 align="center">What an embedding actually is?</h3>
+# Embeddings
 
-An embedding converts your text into a list of numbers that represent its meaning:
+Aperio uses **embeddings** (vector representations of text) to enable semantic search.  
+When you save a memory, its text is converted into a vector of numbers. When you search, your query is converted the same way, and Aperio finds the memories that are mathematically closest.
 
-```text
-"I chose Postgres because of pgvector" → [0.023, -0.847, 0.331, ... ×768]
+---
+
+## Provider: `@huggingface/transformers` (default)
+
+**Zero configuration. Zero external calls. Fully air-gapped.**
+
+```env
+EMBEDDING_PROVIDER=transformers
 ```
 
-Two semantically similar sentences produce vectors that are mathematically close — that's how `recall` finds the right memory even when you phrase the question differently.
+- Uses `Xenova/all-MiniLM-L6-v2` via HuggingFace Transformers.js
+- Runs entirely in JavaScript — no Python, no separate service
+- Produces 384-dimensional vectors
+- Downloads the model on first use (~200 MB cached at `~/.cache/aperio/transformers/`)
+- Works offline after initial download
+- **No data ever leaves your machine**
 
-### 1️⃣ **Ollama** *(default)* | `mxbai-embed-large` — zero external calls, 1024 dims
-#### Aperio is fully air-gapped — zero data leaves your machine
+This is the default and requires no API key, no configuration, and no external service.
 
-Complete privacy with no external API calls at all - thanks to the local embedding model:
+---
 
-`mxbai-embed-large` runs fully locally, produces 1024-dimensional vectors, works natively with pgvector, and generates embeddings in ~15–50ms. No API key. No data leaving your machine. Ever.
+## Provider: Voyage AI (optional)
 
+For higher-quality embeddings, switch to Voyage AI (50M free tokens/month):
 
+```env
+EMBEDDING_PROVIDER=voyage
+VOYAGE_API_KEY=pa-...your-key...
+VOYAGE_MODEL=voyage-3
+```
 
-### 2️⃣ **Voyage AI** *(optional)* | `voyage-3` — 1024 dims, highest quality, 50M free tokens/month
-#### What leaves your machine if choose Voyage AI
+- Produces 1024-dimensional vectors
+- 50M free tokens/month at [dash.voyageai.com](https://dash.voyageai.com)
+- Higher semantic accuracy for complex queries
 
-If Aperio uses **Voyage AI** to generate embeddings, here's exactly what happens:
+### What leaves your machine with Voyage AI
 
 ```
-You save a memory 
-  → text is sent to Voyage AI API
+You save a memory
+  → text sent to Voyage AI API
   → Voyage returns a vector (1024 numbers)
-  → vector + original text stored in YOUR Postgres
+  → vector + original text stored in YOUR database
   → nothing else ever leaves your machine
 ```
 
-**What Voyage AI receives:** only the raw text of the memory being saved.
+**Voyage AI receives:** only the raw text of the memory being saved.
 
-**What Voyage AI never receives:**
+**Voyage AI never receives:**
 - Your conversations with the AI
 - Your other memories
 - Any personal files or system information
 
 ---
+
+## In the terminal
+
+```bash
+# Check embedding status at startup
+# You should see:
+✅ Embeddings ready (transformers)
+
+# Backfill memories that missed embedding generation
+npm run test:backfill
+# Or in chat: "Backfill my embeddings."
+```
+
+---
+
+## Embedding dimension compatibility
+
+| Provider | Dimensions | Compatible schema |
+|----------|-----------|------------------|
+| `transformers` (default) | 384 | `vector(384)` |
+| Voyage AI (`voyage-3`) | 1024 | `vector(1024)` |
+
+**Important**: If you switch embedding providers, previously embedded memories retain their old vectors. A new column is created for the new dimension. Run `backfill_embeddings` to generate vectors for memories that don't have one in the active dimension.
+
+---
+
+## Embedding queue
+
+The `embeddingQueue` in `lib/workers/` processes embeddings in batches. This prevents the main thread from blocking on each embedding call. The queue:
+- Groups pending embeddings
+- Processes them in background batches
+- Retries on failure (up to 3 attempts)
+- Reports progress via the event emitter
+
+---
+
+## Settings
+
+In the Settings overlay (Web UI) or `.env`:
+
+```env
+EMBEDDING_PROVIDER=transformers    # or "voyage"
+EMBEDDING_DIMS=384                  # vector dimension (auto-detected)
+VOYAGE_MODEL=voyage-3               # Voyage AI model name
+TRANSFORMERS_CACHE=~/.cache/aperio/transformers
+```

@@ -1,36 +1,144 @@
-# Hey, welcome to ✨ Aperio wiki 🧐
+# ✨ Aperio Wiki
 
-Aperio gives your AI agents a shared memory — so they actually remember things across sessions, tools, and teammates. 
+**One brain. Every agent. Nothing forgotten.**
 
-> 🚧 Still building this out. Some pages are rough — bear with us.
+Aperio is a self-hosted personal memory layer for AI agents. It gives your agents persistent memory, a wiki, code graph, and document graph — so they actually remember things across sessions, tools, and teammates.
+
+> 🚧 This wiki is actively maintained. Pages are updated with each release.
+
+---
+
+## Quick facts
+
+| | |
+|---|---|
+| **Latest version** | v0.67.5 |
+| **Default port** | `:31337` |
+| **Default AI provider** | `llamacpp` (vendored — no install needed) |
+| **Default embeddings** | `@huggingface/transformers` (local — no API key) |
+| **Default database** | SQLite (`var/aperio.db`) — zero-config |
+| **Alt database** | Postgres + pgvector (Docker) |
+| **MCP tools** | 38 tools across 13 modules |
+| **License** | MIT |
 
 ---
 
 ## Where do you want to start?
 
-| | | |
-|---|---|---|
-| **Never used Aperio before?** | **Just looking for something useful?** | **Building on top?** |
-| Start with [Architecture](Architecture) to get the big picture of how it all fits together, then follow the [Aperio-lite install guide](Aperio-lite-Installation-Guide) to get up and running in minutes | Jump straight to [Commands](Commands) for a full reference, or head to the [MCP Tools Guide](MCP-Tools-Guide) for hands-on examples you can follow along with | Check out [Custom Tools](Custom-Tools) to extend Aperio with your own MCP tools, or [UI Plugins](UI-Plugins) if you want to tweak the interface itself |
+- **First time?** → [Aperio-lite Install Guide](How-to-Install-&-Use-Aperio‐lite?)
+- **Just need commands?** → [Commands](Commands)
+- **Picking an AI model?** → [AI Agents Comparison](AI-Agents-Comparison)
+- **Using MCP tools?** → [MCP Tools Guide](MCP-Tools-Guide) | [MCP Tools Catalog](MCP-Tools)
+- **Something broken?** → [Troubleshooting](Troubleshooting)
+- **Extending Aperio?** → [Build On Top](Build-On-Top)
 
 ---
 
-## What's in here?
+## AI Providers
 
-| | | |
-|---|---|---|
-| 🏗️ **[Architecture](Architecture)** | 🔌 **[MCP Tools](MCP-Tools)** | 📚 **[MCP Tools Guide](MCP-Tools-Guide)** |
-| How Aperio is structured under the hood — storage layers, memory flow, and the design choices that shaped it | The full list of MCP tools Aperio exposes. Drop it into Cursor, Windsurf, or any MCP-compatible agent and start querying memory immediately | Hands-on examples of Aperio in real workflows — what to call, when, and why. Good first stop if docs feel too abstract |
-| 🤖 **[AI Agents Comparison](AI-Agents-Comparison)** | ⌨️ **[Commands](Commands)** | 📦 **[Aperio-lite Install](Aperio-lite-Installation-Guide)** |
-| Side-by-side breakdown of supported agents — capabilities, limits, and which one actually fits your use case | Every CLI command Aperio ships with, what it does, and when to reach for it | Step-by-step guide to getting the lightweight version running. Fewer dependencies, same core memory features |
-| 🧠 **[Memory Types](Memory-Types)** | 🔢 **[Embeddings](Embeddings)** | 🛠️ **[Custom Tools](Custom-Tools)** |
-| Episodic, semantic, and working memory — what each one stores, how they differ, and when Aperio uses which | How Aperio vectorizes context and retrieves the right memories at the right time. Covers models, chunking, and similarity search | Add your own MCP tools on top of Aperio. Covers structure, registration, and how to make them memory-aware |
-| 🧩 **[UI Plugins](UI-Plugins)** | 👥 **[Team Setup](Team-Setup)** | |
-| Extend or restyle the chat interface with custom plugin components | Configure Aperio as a shared memory layer for your whole team — roles, access, and keeping context in sync across people and agents | |
+Aperio supports **6 AI providers**:
+
+| Provider | Type | Default model |
+|----------|------|--------------|
+| **llamacpp** (vendored) | Local | Qwen/Qwen2.5-3B-Instruct-GGUF (or configure your own) |
+| **Anthropic** | Cloud | `claude-haiku-4-5-20251001` |
+| **DeepSeek** | Cloud | `deepseek-v4-flash` |
+| **Gemini** | Cloud | `gemini-2.0-flash` |
+| **Claude Code** | CLI | `claude` (system install) |
+| **Codex CLI** | CLI | OpenAI Codex |
+
+Set `AI_PROVIDER` in `.env` or the Settings overlay. Cloud providers need their respective API keys.
+
+---
+
+## Storage
+
+| Backend | Default | Requires |
+|---------|---------|----------|
+| **SQLite + sqlite-vec + FTS5** | ✅ Default | Nothing — single file at `var/aperio.db` |
+| **Postgres + pgvector** | Optional | Docker or hosted provider |
+
+Auto-detected: uses Postgres when Docker is running, SQLite otherwise. Force with `DB_BACKEND=sqlite` or `DB_BACKEND=postgres`.
 
 ---
 
-*Something broken or missing? [Open an issue](https://github.com/BaiGanio/aperio/issues) 
-or check [Troubleshooting](Troubleshooting).*
+## MCP Tools (38 total)
+
+| Category | Tools | Module |
+|----------|-------|--------|
+| Memory | `remember`, `recall`, `forget`, `update_memory`, `backfill_embeddings`, `deduplicate_memories`, `propose_memory` | `memory.js` |
+| Self-memory | `self_remember`, `self_recall`, `self_update`, `self_forget` | `self-memory.js` |
+| Self-wiki | `self_wiki_write`, `self_wiki_get` | `self-wiki.js` |
+| Files | `read_file`, `grep_files`, `write_file`, `edit_file`, `append_file`, `delete_file`, `read_docx`, `scan_project`, `generate_xlsx`, `generate_docx` | `files.js` |
+| Web | `fetch_url`, `web_search` | `web.js` |
+| Image | `read_image`, `preprocess_image`, `describe_image` | `image.js` |
+| Shell | `run_shell`, `run_node_script`, `run_python_script`, `syntax_check` | `shell.js` |
+| Wiki | `wiki_get`, `wiki_write`, `wiki_search`, `wiki_list`, `propose_wiki` | `wiki.js` |
+| Code graph | `code_search`, `code_context`, `code_outline`, `code_callers`, `code_callees`, `code_repos` | `codegraph.js` |
+| Doc graph | `doc_search`, `doc_context`, `doc_outline`, `doc_refs`, `doc_repos` | `docgraph.js` |
+| GitHub | `fetch_github_issue`, `create_github_issue`, `update_github_issue`, `list_github_issues`, `record_issue_triage` | `github.js` |
+| Data | `export_data`, `import_data` | `data.js` |
+| Database | `db_query`, `db_execute`, `db_schema`, `db_connections` | `database.js` |
 
 ---
+
+## Features at a glance
+
+- **Persistent memory** — 7 structured types (fact, preference, project, decision, solution, source, person)
+- **Semantic search** — vector embeddings via transformers.js or Voyage AI
+- **Full-text search** — SQLite FTS5 or Postgres tsvector fallback
+- **Wiki** — persistent articles with hybrid search, auto-refresh
+- **Code graph** — tree-sitter index of your repos (symbols, callers, callees)
+- **Document graph** — full-text + vector index of notes, docs, PDFs
+- **Round-table mode** — two-agent cross-review for critical answers
+- **Real-time streaming** — SSE + WebSocket to browser
+- **Auto-deduplication** — background job finds near-duplicate memories
+- **Brain export/import** — portable JSON
+- **4 themes** — Light · Dark · Aurora · System
+- **Settings overlay** — full configuration UI (no .env editing needed for most settings)
+- **i18n** — 26 languages (24 EU + Chinese + Japanese)
+- **AES-256-GCM encryption** — optional, keychain-backed
+
+---
+
+## Architecture
+
+```
+Browser / Terminal / MCP host
+  │
+  ├─ Web UI ──────────► server.js (Express + WebSocket on :31337)
+  │
+  ├─ Terminal ────────► lib/terminal.js
+  │
+  └─ MCP host ───────► mcp/index.js (stdio transport)
+                          │
+                   ┌──────┴──────┐
+                   ▼              ▼
+             lib/handlers/   lib/agent/
+             (WS routing)    (orchestrator)
+                   │              │
+                   ▼              ▼
+             lib/streaming/  lib/context/   lib/agent/providers/
+             (SSE + WS)      (prompts,      (Anthropic, llama.cpp,
+                              memories,      DeepSeek, Gemini,
+                              skills)        Claude Code, Codex)
+                                    │
+                                    ▼
+                              mcp/tools/
+                              (38 tools)
+                                    │
+                                    ▼
+                              db/ (SQLite or Postgres)
+```
+
+See [Architecture & Design discussion](https://github.com/BaiGanio/aperio/discussions/24) for deep-dive explanations.
+
+---
+
+## Links
+
+- [GitHub Repo](https://github.com/BaiGanio/aperio)
+- [Discussions](https://github.com/BaiGanio/aperio/discussions)
+- [FAQ](https://github.com/BaiGanio/aperio/discussions/14)
+- [Design Decisions](https://github.com/BaiGanio/aperio/discussions/24)
+- [Security Policy](https://github.com/BaiGanio/aperio/security/policy)
